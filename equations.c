@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <math.h>
+
 int main (int argc, char *argv[]){
     double alpha = 0.8;
     double beta = 0.2;
