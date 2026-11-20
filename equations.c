@@ -7,7 +7,7 @@ struct merlus {
     double E;
     double G;
     double I;
-    
+    gi
 };
 
 int main (int argc, char *argv[]){
