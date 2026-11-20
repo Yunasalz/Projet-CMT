@@ -1,6 +1,15 @@
 #include <stdio.h>
 #include <math.h>
 
+struct merlus {
+    double W;
+    double t;
+    double E;
+    double G;
+    double I;
+    
+};
+
 int main (int argc, char *argv[]){
     FILE * fileToRead = fopen("merlu_age_poids(Feuil1)", "r");
     fread();
