@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <math.h>
+
 struct merlus {
     double W;
     double t;
