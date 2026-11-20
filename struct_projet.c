@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-struct merlus {
+//struct merlus {
     double W;
     double t;
     double E;
