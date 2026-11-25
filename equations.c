@@ -33,10 +33,10 @@ int main (int argc, char *argv[]){
     double f=0.786;
     // il faut importer les poids avant etc 
     double I[MAX_POINTS];
-    for (int i=0; i<len(W+1); i++){
+    for (int i=0; i<n; i++){
         I[i] = Ixm * f * pow(W[i], 2.0/3.0);
-
     }
+    return I;
 
 
 }
