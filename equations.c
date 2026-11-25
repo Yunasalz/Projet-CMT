@@ -14,8 +14,10 @@ int main (int argc, char *argv[]){
     double K= Q*gsi/365;
     double Ixm= 0.1312;
     double f=0.786;
-    for (int i=0;) {
-        I=Ixm
+    // il faut importer les poids avant etc et appeler la fonction linéarisation
+    double I =
+    for (int i=0; i<len(W+1); i++){
+        I[i] = Ixm * f * pow(W[i], 2.0/3.0);
 
     }
 
