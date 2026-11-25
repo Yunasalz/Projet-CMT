@@ -1,9 +1,9 @@
 #include <stdio.h>
 #include <math.h>
 
+
 int main (int argc, char *argv[]){
-    FILE * fileToRead = fopen("merlu_age_poids(Feuil1)", "r");
-    fread();
+    
     double alpha = 0.8;
     double beta = 0.2;
     double gamma = 0.066;
