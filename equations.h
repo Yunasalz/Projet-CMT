@@ -15,13 +15,12 @@
 
     while (fgets(ligne, 100, file) != NULL) {
         if (n >= longueur) break; //definir longueur en paramètre ou alors programme
-
-    fgets(ligne, sizeof(ligne), file); /* On saute la ligne d'en-tête */
-    int k = 0;
-    while (ligne[k] != ';') k++;
-        age[n] = atof(ligne);
-        W[n] = atof(ligne + k + 1);
-        n = n + 1;
+        fgets(ligne, sizeof(ligne), file); 
+        while (ligne[k] != ';'; k++){
+            age[n] = atof(ligne);
+            W[n] = atof(ligne + k + 1);
+            n = n + 1;
+        }
     fclose(file);
  }
     double alpha = 0.8;
@@ -40,3 +39,4 @@
         I[i] = Ixm * f * pow(W[i], 2.0/3.0);
     }
     return I;
+}
