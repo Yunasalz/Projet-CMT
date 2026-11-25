@@ -1,9 +1,26 @@
 #include <stdio.h>
 #include <math.h>
+#define MAX_POINTS 1000000
 
 
 int main (int argc, char *argv[]){
     
+    FILE * fileToRead = fopen("merlu_age_poids(Feuil1)", "r");
+    if (fileToRead == NULL) {
+        printf("Erreur d'ouverture du fichier.\n");
+        return 1;
+    }
+    double age[MAX_POINTS], W[MAX_POINTS];
+    int n = 0;
+    char ligne[300];
+
+    fgets(ligne, sizeof(ligne), fileToRead); /* On saute la ligne d'en-tête */
+    
+    // On lit les deux colonnes (âge et poids) ligne par ligne
+    while (n < MAX_POINTS && fscanf(fileToRead, "%lf;%lf", &age[n], &W[n]) == 2) {
+        n++;
+    }
+    fclose(fileToRead);
     double alpha = 0.8;
     double beta = 0.2;
     double gamma = 0.066;
@@ -14,8 +31,8 @@ int main (int argc, char *argv[]){
     double K= Q*gsi/365;
     double Ixm= 0.1312;
     double f=0.786;
-    // il faut importer les poids avant etc et appeler la fonction linéarisation
-    double I =
+    // il faut importer les poids avant etc 
+    double I[MAX_POINTS];
     for (int i=0; i<len(W+1); i++){
         I[i] = Ixm * f * pow(W[i], 2.0/3.0);
 
