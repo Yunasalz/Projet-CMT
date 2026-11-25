@@ -5,8 +5,8 @@
 
 int main (int argc, char *argv[]){
     
-    FILE * fileToRead = fopen("merlu_age_poids(Feuil1)", "r");
-    if (fileToRead == NULL) {
+    FILE * file = fopen("merlu_age_poids(Feuil1)", "r");
+    if (file == NULL) {
         printf("Erreur d'ouverture du fichier.\n");
         return 1;
     }
@@ -14,13 +14,13 @@ int main (int argc, char *argv[]){
     int n = 0;
     char ligne[300];
 
-    fgets(ligne, sizeof(ligne), fileToRead); /* On saute la ligne d'en-tête */
+    fgets(ligne, sizeof(ligne), file); /* On saute la ligne d'en-tête */
     
     // On lit les deux colonnes (âge et poids) ligne par ligne
-    while (n < MAX_POINTS && fscanf(fileToRead, "%lf;%lf", &age[n], &W[n]) == 2) {
+    while (n < MAX_POINTS && fscanf(file, "%lf;%lf", &age[n], &W[n]) == 2) {
         n++;
     }
-    fclose(fileToRead);
+    fclose(file);
     double alpha = 0.8;
     double beta = 0.2;
     double gamma = 0.066;
