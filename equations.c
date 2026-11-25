@@ -4,26 +4,6 @@
 
 
 int main (int argc, char *argv[]){
-    
-    FILE * file = fopen("merlu_age_poids(Feuil1)", "r");
-    if (file == NULL) {
-        printf("Erreur d'ouverture du fichier.\n");
-        return 1;
-    }
-    double age[MAX_POINTS], W[MAX_POINTS];
-    int n = 0;
-    char ligne[300];
-
-    while (fgets(ligne, 100, file) != NULL) {
-        if (n >= longueur) break; //definir longueur en paramètre ou alors programme
-
-    fgets(ligne, sizeof(ligne), file); /* On saute la ligne d'en-tête */
-    int k = 0;
-    while (ligne[k] != ';') k++;
-        age[n] = atof(ligne);
-        W[n] = atof(ligne + k + 1);
-        n = n + 1;
-    fclose(file);
 
     double alpha = 0.8;
     double beta = 0.2;
