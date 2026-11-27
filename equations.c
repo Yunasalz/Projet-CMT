@@ -22,7 +22,9 @@ int extract_W(const char *nom_fichier, double age[], double W[]) {
             W[n] = atof(line + k + 1);
             n = n + 1;
         }
+
     fclose(file);
+    return n;
  }}
 
  void compute_I(const double W[], double I[], int n) {
