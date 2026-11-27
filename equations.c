@@ -39,9 +39,9 @@ void compute_G(const double W[], double G[], int n) {
     }
     //printf("G[%d] = %f\n", n-1, G[n-1]); pour vérif
 }
-void compute_K(const double Gsi[], double K[], int n) {
+void compute_K(const double GSI[], double K[], int n) {
     for (int i=0; i<n; i++){
-        K[i] = Q * Gsi[i] / 365.0;
+        K[i] = Q * GSI[i] / 365.0;
     }
     //printf("K[%d] = %f\n", n-1, K[n-1]); pour vérif
 }
