@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <math.h>
+#include "equations.h"
 
 double concentrat_diff(double C0, double W, double I, double Cd, double alpha, double E, double G, double K, double dt) {
     // pas mettre direct ici juste C0 = 0 ?? -> non plutôt le mettre dans main

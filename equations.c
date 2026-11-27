@@ -35,7 +35,7 @@ void compute_I(const double W[], double I[], int n) {
  }
 void compute_G(const double W[], double G[], int n) {
     for (int i=1; i<n; i++){
-        G[i] = (log(W[i]) - log(W[i-1])) / (age[i] - age[i-1]);
+        G[i] = (log(W[i]) - log(W[i-1])) / (age[i] - age[i-1]); 
     }
     //printf("G[%d] = %f\n", n-1, G[n-1]); pour vérif
 }
