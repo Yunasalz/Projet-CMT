@@ -31,6 +31,25 @@ int extract_W(const char *nom_fichier, double age[], double W[]) {
     for (int i=0; i<n; i++){
         I[i] = Ixm * f * pow(W[i], 2.0/3.0);
     }
-    printf("I[%d] = %f\n", n-1, I[n-1]);
+    //printf("I[%d] = %f\n", n-1, I[n-1]); pour vérif
  }
+void compute_G(const double W[], double G[], int n) {
+    for (int i=1; i<n; i++){
+        G[i] = (log(W[i]) - log(W[i-1])) / (age[i] - age[i-1]);
+    }
+    //printf("G[%d] = %f\n", n-1, G[n-1]); pour vérif
+}
+void compute_K(const double Gsi[], double K[], int n) {
+    for (int i=0; i<n; i++){
+        K[i] = Q * Gsi[i] / 365.0;
+    }
+    //printf("K[%d] = %f\n", n-1, K[n-1]); pour vérif
+}
+void compute_E(const double W[], double E[], int n){
+    for (int i=0; i<n; i++){
+        E[i] = phi * pow(W[i], beta) * exp(gamma * temperature);
+    }
+    //printf("E[%d] = %f\n", n-1, E[n-1]); pour vérif
+}
+
 

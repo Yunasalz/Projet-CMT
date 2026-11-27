@@ -17,7 +17,6 @@ void compute_G(const double W[], double G[], int n);
 void compute_Gsi(const double W[], double Gsi[], int n);
 void compute_K(const double Gsi[], double K[], int n);
 void compute_E(const double W[], double E[], int n);
-void compute_G(const double W[], double G[], int n);
 
 
 //int extraire_W(); paramètres à mettre dedans ?????
