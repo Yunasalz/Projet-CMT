@@ -25,9 +25,9 @@ int extract_W(const char *nom_fichier, double age[], double W[]) {
 
     fclose(file);
     return n;
- }}
+}}
 
- void compute_I(const double W[], double I[], int n) {
+void compute_I(const double W[], double I[], int n) {
     for (int i=0; i<n; i++){
         I[i] = Ixm * f * pow(W[i], 2.0/3.0);
     }
