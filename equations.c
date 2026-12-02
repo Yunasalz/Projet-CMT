@@ -15,7 +15,7 @@ int extract_W(const char *nom_fichier, double age[], double W[]) {
     char line[300];
     
     while (fgets(line, sizeof(line), file) != NULL) {
-        if (n >= MAX_POINTS) break; //definir longueur en paramètre ou alors programme 
+        if (n >= MAX_POINTS) break; 
         int k = 0;
         if (sscanf(line, "%lf;%lf", &age[n], &W[n]) == 2) {
             n++;
@@ -25,35 +25,35 @@ int extract_W(const char *nom_fichier, double age[], double W[]) {
     return n;
 }
 
-//void compute_I(const double W[], double I[], int n) {
-    //for (int i=0; i<n; i++){
-        //I[i] = Ixm * f * pow(W[i], 2.0/3.0);
-    //}
+void compute_I(const double W[], double I[], int n) {
+    for (int i=0; i<n; i++){
+        I[i] = Ixm * f * pow(W[i], 2.0/3.0);
+    }}
     //printf("I[%d] = %f\n", n-1, I[n-1]); pour vérif
- //void compute_GSI(const double W[], double GSI[], int n) {
-    //for (int i=0; i<n; i++){
-        //GSI[i] = (log(W[i]) - log(W[i-1])) / (age[i] - age[i-1]); 
-    //}
+void compute_GSI(const double W[], double GSI[], int n) {
+    for (int i=0; i<n; i++){
+        GSI[i] = (log(W[i]) - log(W[i-1])) / (age[i] - age[i-1]); 
+    }}
     //printf("GSI[%d] = %f\n", n-1, GSI[n-1]); pour vérif
-//void compute_G(const double W[], const double age[], double G[], int n) {
-    //for (int i=1; i<n; i++){
-      //  G[i] = (log(W[i]) - log(W[i-1])) / (age[i] - age[i-1]); 
-    //}
+void compute_G(const double W[], const double age[], double G[], int n) {
+    for (int i=1; i<n; i++){
+      G[i] = (log(W[i]) - log(W[i-1])) / (age[i] - age[i-1]); 
+    }}
     //printf("G[%d] = %f\n", n-1, G[n-1]); pour vérif
 //}
-//void compute_K(const double GSI[], double K[], int n) {
-  //  for (int i=0; i<n; i++){
-       // K[i] = Q * GSI[i] / 365.0;
-    //}
+void compute_K(const double GSI[], double K[], int n) {
+    for (int i=0; i<n; i++){
+        K[i] = Q * GSI[i] / 365.0;
+    }}
     //printf("K[%d] = %f\n", n-1, K[n-1]); pour vérif
 //}
-//void compute_E(const double W[], double E[], int n){
-  //  for (int i=0; i<n; i++){
-    //    E[i] = phi * pow(W[i], beta) * exp(gamma * temperature);
-    //}
+void compute_E(const double W[], double E[], int n){
+     for (int i=0; i<n; i++){
+        E[i] = phi * pow(W[i], beta) * exp(gamma * temperature);
+    }}
     //printf("E[%d] = %f\n", n-1, E[n-1]); pour vérif
 //}
-//void compute_GSI(const double W[], int n) {
+
     
 
 //trouver formule gsi + ajouter fichier main + comment vérifier que on arrive bien à lire fichier

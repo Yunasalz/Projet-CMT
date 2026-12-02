@@ -33,11 +33,15 @@ int main(int argc, char * argv[]) {
         printf("Age: %f, W: %f\n", age[i], W[i]);
     }
     printf("Nombre de points extraits : %d\n", n);
-    //compute_I(W, I, n);
-    //compute_G(age, W, G, n);
-    //compute_K(GSI, K, n); 
-    //compute_E(W, E, n);
-    //compute_GSI(W, GSI, n);
+    compute_I(W, I, n);
+    compute_GSI(W, GSI, n);
+    compute_G(age, W, G, n);
+    compute_K(GSI, K, n); 
+    compute_E(W, E, n);
+    for (int i = 0; i < n; i++) {
+        printf("I: %f, GSI: %f, G: %f, K: %f, E: %f\n", I[i], GSI[i], G[i], K[i], E[i]);
+    }
+    
     
     //C[0] = 0.0; // je me rappelle plus les autres variables on aplus besoin de les redef dcp ?
     //for (int i = 0; i < n - 1; i++) {
