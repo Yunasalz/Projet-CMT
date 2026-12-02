@@ -16,11 +16,13 @@ int extract_W(const char *nom_fichier, double age[], double W[],int MAX_POINTS) 
     
     while (fgets(line, sizeof(line), file) != NULL) {
         if (n >= MAX_POINTS) break; //definir longueur en paramètre ou alors programme 
-        for (int k=0;line[k] != ';'; k++){
+        int k = 0;
+        while (line[k] != '\0' && line[k] != ',') {
             age[n] = atof(line);
             W[n] = atof(line + k + 1);
-            n = n + 1;
+            k++;
         }
+        n ++;
     }
 
     fclose(file);
