@@ -13,18 +13,9 @@
 
 int extract_W(const char *nom_fichier, double age[], double W[]);
 void compute_I(const double W[], double I[], int n);
-void compute_G(const double W[], double G[], int n);
-void compute_GSI(const double W[], double GSI[], int n); // je comprend pas ou elle est elle ?
+void compute_G(const double W[], const double age[], double G[], int n);
+void compute_GSI(const double W[], const double age[], double GSI[], int n); // je comprend pas ou elle est elle ?
 void compute_K(const double GSI[], double K[], int n);
 void compute_E(const double W[], double E[], int n);
 
 
-//int extraire_W(); paramètres à mettre dedans ?????
-
-
-    //double gsi= 0;
-    
-    //double K= Q*gsi/365;
-   
-    // il faut importer les poids avant etc 
-    

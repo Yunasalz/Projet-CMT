@@ -30,7 +30,7 @@ void compute_I(const double W[], double I[], int n) {
         I[i] = Ixm * f * pow(W[i], 2.0/3.0);
     }}
     //printf("I[%d] = %f\n", n-1, I[n-1]); pour vérif
-void compute_GSI(const double W[], double GSI[], int n) {
+void compute_GSI(const double W[], const double age[], double GSI[], int n) {
     for (int i=0; i<n; i++){
         GSI[i] = (log(W[i]) - log(W[i-1])) / (age[i] - age[i-1]); 
     }}

@@ -34,12 +34,15 @@ int main(int argc, char * argv[]) {
     }
     printf("Nombre de points extraits : %d\n", n);
     compute_I(W, I, n);
-    compute_GSI(W, GSI, n);
-    compute_G(age, W, G, n);
+    compute_GSI(W,age, GSI, n);
+    compute_G( W, age, G, n);
     compute_K(GSI, K, n); 
     compute_E(W, E, n);
     for (int i = 0; i < n; i++) {
-        printf("I: %f, GSI: %f, G: %f, K: %f, E: %f\n", I[i], GSI[i], G[i], K[i], E[i]);
+        printf("I: %f, G: %f, K: %f, E: %f\n", I[i], G[i], K[i], E[i]);
+    }
+    for(int i=1; i<n; i++){
+        printf("GSI :%f\n", GSI[i]);
     }
     
     
