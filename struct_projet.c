@@ -2,6 +2,7 @@
 #include <math.h>
 #include <stdlib.h>
 #include "equations.h"
+#define MAX_POINTS 10000
 
 struct merlus {
     double W;
@@ -13,7 +14,7 @@ struct merlus {
 };
 
 //js plus où on voulait mettre le main mais dcp ça c'est là pour le moment
-int main() {
+int main(int argc, char * argv[]) {
     double age[MAX_POINTS];
     double W[MAX_POINTS];
     double I[MAX_POINTS];
@@ -24,10 +25,11 @@ int main() {
     double C[MAX_POINTS];
 
     int n = extract_W("merlu_age_poids(Feuil1).csv", age, W);
-    if (n <= 0) {
-        printf("Erreur d'ouverture ou fichier vide.\n");
-        return 1;
-    }
+    //if (n <= 0) {
+      //  printf("Erreur d'ouverture ou fichier vide.\n");
+        //return 1;
+    //}
+
     for (int i = 0; i < n; i++) {
         printf("Age: %f, W: %f\n", age[i], W[i]);
     }
@@ -42,4 +44,6 @@ int main() {
     //for (int i = 0; i < n - 1; i++) {
        // C[i+1] = concentrat_diff(C[i], W[i], I[i], Cd, alpha, E[i], G[i], K[i], dt);
     //}
+    
+    return 0;
 }
