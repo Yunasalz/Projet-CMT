@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <math.h>
-#define MAX_POINTS 1000000
+#define MAX_POINTS 10000
 #include <stdlib.h>
 #include "equations.h"
 
