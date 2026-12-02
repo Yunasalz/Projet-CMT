@@ -25,11 +25,10 @@ int main(int argc, char * argv[]) {
     double C[MAX_POINTS];
 
     int n = extract_W("merlu_age_poids(Feuil1).csv", age, W);
-    //if (n <= 0) {
-      //  printf("Erreur d'ouverture ou fichier vide.\n");
-        //return 1;
-    //}
-
+    if (n <= 0) {
+       printf("Erreur d'ouverture ou fichier vide.\n");
+       return 1;
+    }
     for (int i = 0; i < n; i++) {
         printf("Age: %f, W: %f\n", age[i], W[i]);
     }

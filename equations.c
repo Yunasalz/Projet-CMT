@@ -9,7 +9,7 @@ int extract_W(const char *nom_fichier, double age[], double W[]) {
     FILE *file = fopen(nom_fichier, "r");
     if (file == NULL) {
         printf("Erreur d'ouverture du fichier.\n");
-        return 1;
+        return -1;
     }
     int n = 0;
     char line[300];
@@ -17,7 +17,7 @@ int extract_W(const char *nom_fichier, double age[], double W[]) {
     while (fgets(line, sizeof(line), file) != NULL) {
         if (n >= MAX_POINTS) break; //definir longueur en paramètre ou alors programme 
         int k = 0;
-        if (sscanf(line, "%lf,%lf", &age[n], &W[n]) == 2) {
+        if (sscanf(line, "%lf;%lf", &age[n], &W[n]) == 2) {
             n++;
         }
     }
