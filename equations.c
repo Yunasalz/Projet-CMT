@@ -51,6 +51,7 @@ void compute_E(const double W[], double E[], int n){
     }
     //printf("E[%d] = %f\n", n-1, E[n-1]); pour vérif
 }
+
 //trouver formule gsi + ajouter fichier main + comment vérifier que on arrive bien à lire fichier
 //essayer de tout compiler+structure à quoi ca sert
 
