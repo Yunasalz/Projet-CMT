@@ -14,9 +14,8 @@ int extract_W(const char *nom_fichier, double age[], double W[]) {
     int n = 0;
     char line[300];
     int length = sizeof(file[0]);
-    while (fgets(line, 100, file) != NULL) {
-        if (n >= length) break; //definir longueur en paramètre ou alors programme
-        fgets(line, sizeof(line), file); 
+    while (fgets(line, sizeof(line), file) != NULL) {
+        if (n >= length) break; //definir longueur en paramètre ou alors programme 
         while (int k=0;line[k] != ';'; k++){
             age[n] = atof(line);
             W[n] = atof(line + k + 1);
@@ -33,7 +32,7 @@ void compute_I(const double W[], double I[], int n) {
     }
     //printf("I[%d] = %f\n", n-1, I[n-1]); pour vérif
  }
-void compute_G(const double W[], double G[], int n) {
+void compute_G(const double W[], const double age[], double G[], int n) {
     for (int i=1; i<n; i++){
         G[i] = (log(W[i]) - log(W[i-1])) / (age[i] - age[i-1]); 
     }
