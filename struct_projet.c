@@ -44,6 +44,8 @@ int main(int argc, char * argv[]) {
     for(int i=1; i<n; i++){
         printf("GSI :%f\n", GSI[i]);
     }
+    //juste G GSI K sont pas défini pour le premier point car ils dépendent de i-1, est ce qu'on fait commencer l'équadiff 
+    //a i=1 ou alors on met tout a 0 pour i=-1?
     
     
     //C[0] = 0.0; // je me rappelle plus les autres variables on aplus besoin de les redef dcp ?
