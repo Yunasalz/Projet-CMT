@@ -28,7 +28,6 @@ int main() {
         printf("Erreur d'ouverture ou fichier vide.\n");
         return 1;
     }
-    int n = extract_W("merlu_age_poids(Feuil1).csv", age, W);
     for (int i = 0; i < n; i++) {
         printf("Age: %f, W: %f\n", age[i], W[i]);
     }
