@@ -30,10 +30,14 @@ void compute_I(const double W[], double I[], int n) {
         I[i] = Ixm * f * pow(W[i], 2.0/3.0);
     }}
     //printf("I[%d] = %f\n", n-1, I[n-1]); pour vérif
-void compute_GSI(const double W[], const double age[], double GSI[], int n) {
+void compute_GSI(double GSI[], int n) {
     for (int i=0; i<n; i++){
-        GSI[i] = (log(W[i]) - log(W[i-1])) / (age[i] - age[i-1]); 
-    }}
+        if (i<mature_age){
+            GSI[i] = 0; }
+        else {
+            GSI[i] = GSI_adulte; }
+        }
+}
     //printf("GSI[%d] = %f\n", n-1, GSI[n-1]); pour vérif
 void compute_G(const double W[], const double age[], double G[], int n) {
     for (int i=1; i<n; i++){
@@ -53,6 +57,16 @@ void compute_E(const double W[], double E[], int n){
     }}
     //printf("E[%d] = %f\n", n-1, E[n-1]); pour vérif
 //}
+void compute_Cd(double Cd[], int n) {
+    for (int i=0; i<n; i++){
+        if (i<teen_age){
+            Cd[i] = Cd_juv; }
+        else if (i<adult_age){
+            Cd[i] = Cd_teen; }
+        else {
+            Cd[i] = Cd_adulte; }
+        }
+}
 
     
 
