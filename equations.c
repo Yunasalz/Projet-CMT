@@ -33,7 +33,7 @@ void compute_I(const double W[], double I[], int n) {
 void compute_GSI(double GSI[], int n) {
     for (int i=0; i<n; i++){
         if (i<mature_age){
-            GSI[i] = 0; }
+            GSI[i] = GSI_juv; }
         else {
             GSI[i] = GSI_adulte; }
         }

@@ -10,13 +10,14 @@
 #define temperature (15)
 #define Ixm (0.1312)
 #define f (0.786)
-#define GSI_adulte(?)
-#define Cd_adulte (?)
-#define Cd_juv (?)
-#define Cd_teen (?)
-#define mature_age (?)
-#define teen_age (?)
-#define adult_age (?)
+#define GSI_adulte  (0.0663)
+#define GSI_juv (0.0028)
+#define Cd_adulte (0.27)
+#define Cd_juv (0.04) //microgramme/gramme
+#define Cd_teen (0.018)
+#define mature_age (5) //femelles=6/7 ans et males 4 ans
+#define teen_age (1)
+#define adult_age (3)
 
 
 int extract_W(const char *nom_fichier, double age[], double W[]);
