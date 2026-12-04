@@ -24,6 +24,7 @@ int main(int argc, char * argv[]) {
     double E[MAX_POINTS];
     double K[MAX_POINTS];
     double C[MAX_POINTS];
+    double Cd[MAX_POINTS];
 
     int n = extract_W("merlu_age_poids(Feuil1).csv", age, W);
     if (n <= 0) {
@@ -42,9 +43,6 @@ int main(int argc, char * argv[]) {
     //compute_E(W, E, n);
     for (int i = 0; i < n; i++) {
         printf("GSI[%d] = %f, Cd[%d] = %f\n", i, GSI[i], i, Cd[i]);
-    }
-    for(int i=1; i<n; i++){
-        printf("GSI :%f\n", GSI[i]);
     }
     //juste G GSI K sont pas défini pour le premier point car ils dépendent de i-1, est ce qu'on fait commencer l'équadiff 
     //a i=1 ou alors on met tout a 0 pour i=-1?
