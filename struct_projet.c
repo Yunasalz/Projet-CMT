@@ -4,6 +4,7 @@
 #include "equations.h"
 #define MAX_POINTS 10000
 
+//a mettre structure sur.h, et calculer toutes les vaurs pour les differents temps ? , a quoi ca nous sert dans notre code ?
 struct merlus {
     double W;
     double t;

@@ -10,12 +10,21 @@
 #define temperature (15)
 #define Ixm (0.1312)
 #define f (0.786)
+#define GSI_adulte(?)
+#define Cd_adulte (?)
+#define Cd_juv (?)
+#define Cd_teen (?)
+#define mature_age (?)
+#define teen_age (?)
+#define adult_age (?)
+
 
 int extract_W(const char *nom_fichier, double age[], double W[]);
 void compute_I(const double W[], double I[], int n);
 void compute_G(const double W[], const double age[], double G[], int n);
-void compute_GSI(const double W[], const double age[], double GSI[], int n); // je comprend pas ou elle est elle ?
+void compute_GSI(double GSI[], int n); // je comprend pas ou elle est elle ?
 void compute_K(const double GSI[], double K[], int n);
 void compute_E(const double W[], double E[], int n);
+void compute_Cd(double Cd[], int n);
 
 
