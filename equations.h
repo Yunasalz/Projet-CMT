@@ -42,5 +42,11 @@ void compute_E(const double W[], double E[], int n);
 void compute_Cd( const double age[], double Cd[], int n);
 double concentration_diff(double C, const struct hake *h, double G);
 
+//risk assessment
+//TRV=1.3 %ug/kg/semaine
+//W_child=20 %kg
+//W_woman=65
+//W_man=80
+//
 
 
