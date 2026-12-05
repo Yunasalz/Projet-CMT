@@ -35,20 +35,21 @@ int main(int argc, char * argv[]) {
         //printf("Age: %f, W: %f\n", age[i], W[i]);
     }
     //printf("Nombre de points extraits : %d\n", n);
-    //compute_I(W, I, n);
+    compute_I(W, I, n);
     compute_GSI(GSI, n);
     compute_Cd(Cd, n);
-    //compute_G( W, age, G, n);
-    //compute_K(GSI, K, n); 
-    //compute_E(W, E, n);
+    compute_G( W, age, G, n);
+    compute_K(GSI, K, n); 
+    compute_E(W, E, n);
     for (int i = 0; i < n; i++) {
-        printf("GSI[%d] = %f, Cd[%d] = %f\n", i, GSI[i], i, Cd[i]);
+        //printf("GSI[%d] = %f, Cd[%d] = %f\n", i, GSI[i], i, Cd[i]);
     }
     //juste G GSI K sont pas défini pour le premier point car ils dépendent de i-1, est ce qu'on fait commencer l'équadiff 
     //a i=1 ou alors on met tout a 0 pour i=-1?
     
     
     //C[0] = C0; // je me rappelle plus les autres variables on aplus besoin de les redef dcp ?
+    C[0] = 0.0; // je me rappelle plus les autres variables on aplus besoin de les redef dcp ?
     //for (int i = 0; i < n - 1; i++) {
        // C[i+1] = concentrat_diff(C[i], W[i], I[i], Cd, alpha, E[i], G[i], K[i], dt);
     //}
