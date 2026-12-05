@@ -41,7 +41,7 @@ int main(int argc, char * argv[]) {
            c= concentration_diff(c, &h[i], h[i+1].G); // Update concentration using the differential equation
         }
         h[i + 1].C = c; // Update the next concentration
-        printf("age %f : C = %f\n", h[i+1].age, h[i+1].C);
+        //printf("age %f : C = %f\n", h[i+1].age, h[i+1].C);
     }
     printf("age;W;I;G;GSI;E;K;Cd;C\n"); // je tente ca pour voir si ça rempli correctement le txt
     for (int i = 0; i < n; i++) {
