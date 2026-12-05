@@ -38,7 +38,7 @@ grid on;
 
 % Ingestion selon le poids 
 subplot(2, 2, 4);
-plot(W, I, '-m', 'LineWidth', 1.5);
+plot(W, I, '-g', 'LineWidth', 1.5);
 xlabel('Weight (W)'); ylabel('Ingestion rate (I)');
 title('Ingestion rate I vs Weight W');
 grid on;
