@@ -19,7 +19,7 @@
 #define teen_age (1)
 #define adult_age (3)
 #define dt (1) //years
-#define C0 (0.0) //initial concentration
+
 
 
 
@@ -31,5 +31,6 @@ void compute_GSI(double GSI[], int n); // je comprend pas ou elle est elle ?
 void compute_K(const double GSI[], double K[], int n);
 void compute_E(const double W[], double E[], int n);
 void compute_Cd(double Cd[], int n);
+double concentrat_diff(double C0, double I, double Cd, double E, double G, double K);
 
 
