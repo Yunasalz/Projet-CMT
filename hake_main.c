@@ -48,4 +48,5 @@ int main(int argc, char * argv[]) {
         printf("%f;%f;%f;%f;%f;%f;%f;%f;%f\n", h[i].age, h[i].W, h[i].I, h[i].G, h[i].GSI, h[i].E, h[i].K, h[i].Cd, h[i].C);
     }
     return 0;
+    //C est en microgrammes par g qui est egale à mg par kg
 }
