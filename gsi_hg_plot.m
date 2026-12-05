@@ -48,11 +48,21 @@ TVR = 1.3;
 W_child= 25;
 W_woman = 65;
 W_man = 81;
-Conc_max= max(data.C);
+Conc_max=(data.C);
 Max_intake_child = TVR * W_child/Conc_max;
 Max_intake_woman = TVR * W_woman/Conc_max;
 Max_intake_man = TVR * W_man/Conc_max;
-yline(Max_intake_child,'')
+
+
+figure('Name', 'mercury weekly intake threshold', 'Color', 'white');
+hold on 
+yline(Max_intake_child, 'r--', 'Enfant (25 kg)', 'LineWidth', 1.5);
+yline(Max_intake_woman, 'b--', 'Femme (65 kg)', 'LineWidth', 1.5);
+yline(Max_intake_man,   'k--', 'Homme (81 kg)', 'LineWidth', 1.5);
+plot(age, '-g','LineWidth', 1.5);
+xlabel('Weight (W)'); ylabel('Concentration (C)');
+title('Concentration C vs Weight W ')
+
 
 
 
