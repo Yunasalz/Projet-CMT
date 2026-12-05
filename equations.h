@@ -7,7 +7,7 @@
 #define gamma (0.066)
 #define phi (0.0029)
 #define Q ((0.59+0.12)/2)
-#define temperature (15)
+#define temperature (13)
 #define Ixm (0.1312)
 #define f (0.786)
 #define GSI_adulte  (0.0663)
