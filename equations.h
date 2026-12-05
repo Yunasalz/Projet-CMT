@@ -18,6 +18,10 @@
 #define mature_age (5) //femelles=6/7 ans et males 4 ans
 #define teen_age (1)
 #define adult_age (3)
+#define dt (1) //years
+#define C0 (0.0) //initial concentration
+
+
 
 
 int extract_W(const char *nom_fichier, double age[], double W[]);
