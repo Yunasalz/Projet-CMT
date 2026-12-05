@@ -40,6 +40,7 @@ void compute_GSI(double GSI[], int n) {
 }
     //printf("GSI[%d] = %f\n", n-1, GSI[n-1]); pour vérif
 void compute_G(const double W[], const double age[], double G[], int n) {
+    G[0] = 0.0; 
     for (int i=1; i<n; i++){
       G[i] = (log(W[i]) - log(W[i-1])) / (age[i] - age[i-1]); 
     }}
@@ -70,6 +71,4 @@ void compute_Cd(double Cd[], int n) {
 
     
 
-//trouver formule gsi + ajouter fichier main + comment vérifier que on arrive bien à lire fichier
-//essayer de tout compiler+structure à quoi ca sert
 
