@@ -21,7 +21,7 @@
 #define dt (1.0/365.0) //years
 #define C0 (0.0) // Initial concentration
 
-struct merlus {
+struct hake {
     double W;
     double age;
     double I;
@@ -40,7 +40,7 @@ void compute_GSI(const double age[], double GSI[], int n); // je comprend pas ou
 void compute_K(const double GSI[], double K[], int n);
 void compute_E(const double W[], double E[], int n);
 void compute_Cd( const double age[], double Cd[], int n);
-double concentration_diff(double C, const struct merlus*m, double G);
+double concentration_diff(double C, const struct hake *h, double G);
 
 
 
