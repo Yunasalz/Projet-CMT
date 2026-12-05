@@ -53,6 +53,7 @@ int main(int argc, char * argv[]) {
     //m[i] = (struct merlus){age[i], W[i], I[i], E[i], G[i], K[i], Cd[i], 0.0};
     
     m[0].C = C0; // Initial concentration
+    double C0 = 0.0; // je me rappelle plus les autres variables on aplus besoin de les redef dcp ?
     for (int i = 0; i < n - 1; i++) {
         double c= m[i].C;
         int pas= (int)round((m[i+1].age - m[i].age) / dt); // Calculate the number of steps based on age difference and dt
