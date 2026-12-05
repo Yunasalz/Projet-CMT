@@ -42,3 +42,4 @@ plot(G, C, '-g', 'LineWidth', 1.5);
 xlabel('Growth rate (G)'); ylabel('Concentration (C)');
 title('Concentration C vs Growth rate G');
 grid on;
+
