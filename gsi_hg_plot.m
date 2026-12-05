@@ -43,3 +43,13 @@ xlabel('Growth rate (G)'); ylabel('Concentration (C)');
 title('Concentration C vs Growth rate G');
 grid on;
 
+%Mercury weekly intake threshold
+TVR = 1.3;
+W_child= 25;
+W_woman = 65;
+W_man = 81;
+Conc_max= max(data.C);
+Max_intake_child = TVR * W_child/Conc_max;
+Max_intake_woman = TVR * W_woman/Conc_max;
+Max_intake_man = TVR * W_man/Conc_max;
+
