@@ -43,5 +43,9 @@ int main(int argc, char * argv[]) {
         h[i + 1].C = c; // Update the next concentration
         printf("age %f : C = %f\n", h[i+1].age, h[i+1].C);
     }
+    printf("age;W;I;G;GSI;E;K;Cd;C\n"); // je tente ca pour voir si ça rempli correctement le txt
+    for (int i = 0; i < n; i++) {
+        printf("%f;%f;%f;%f;%f;%f;%f;%f;%f\n", h[i].age, h[i].W, h[i].I, h[i].G, h[i].GSI, h[i].E, h[i].K, h[i].Cd, h[i].C);
+    }
     return 0;
 }
