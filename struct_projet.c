@@ -2,7 +2,7 @@
 #include <math.h>
 #include <stdlib.h>
 #include "equations.h"
-#define MAX_POINTS 10000
+
 
 //a mettre structure sur.h, et calculer toutes les vaurs pour les differents temps ? , a quoi ca nous sert dans notre code ?
 struct merlus {
@@ -48,10 +48,9 @@ int main(int argc, char * argv[]) {
     //a i=1 ou alors on met tout a 0 pour i=-1?
     
     
-    //C[0] = 0.0; // je me rappelle plus les autres variables on aplus besoin de les redef dcp ?
+    //C[0] = C0; // je me rappelle plus les autres variables on aplus besoin de les redef dcp ?
     //for (int i = 0; i < n - 1; i++) {
        // C[i+1] = concentrat_diff(C[i], W[i], I[i], Cd, alpha, E[i], G[i], K[i], dt);
     //}
-    
     return 0;
 }
