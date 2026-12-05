@@ -47,6 +47,6 @@ double concentration_diff(double C, const struct hake *h, double G);
 //W_child=20 %kg
 //W_woman=65
 //W_man=80
-//
+//r
 
 
