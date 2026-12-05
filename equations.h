@@ -18,7 +18,7 @@
 #define mature_age (5) //femelles=6/7 ans et males 4 ans
 #define teen_age (1)
 #define adult_age (3)
-#define dt (1/365) //years
+#define dt (1.0/365.0) //years
 
 struct merlus {
     double W;
