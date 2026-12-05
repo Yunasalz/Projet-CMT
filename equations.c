@@ -16,7 +16,6 @@ int extract_W(const char *nom_fichier, double age[], double W[]) {
     
     while (fgets(line, sizeof(line), file) != NULL) {
         if (n >= MAX_POINTS) break; 
-        int k = 0;
         if (sscanf(line, "%lf;%lf", &age[n], &W[n]) == 2) {
             n++;
         }
