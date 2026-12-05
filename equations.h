@@ -19,6 +19,7 @@
 #define teen_age (1)
 #define adult_age (3)
 #define dt (1.0/365.0) //years
+#define C0 (0.0) // Initial concentration
 
 struct merlus {
     double W;
