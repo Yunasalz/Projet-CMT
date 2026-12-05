@@ -3,7 +3,7 @@
 #include <stdlib.h>
 #define MAX_POINTS 10000
 #define alpha (0.8)
-#define beta (0.2)
+#define beta (-0.2)
 #define gamma (0.066)
 #define phi (0.0029)
 #define Q ((0.59+0.12)/2)

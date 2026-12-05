@@ -48,7 +48,7 @@ void compute_G(const double W[], const double age[], double G[], int n) {
 //}
 void compute_K(const double GSI[], double K[], int n) {
     for (int i=0; i<n; i++){
-        K[i] = Q * GSI[i];
+        K[i] = (Q * GSI[i])/365.0;
     }}
     //printf("K[%d] = %f\n", n-1, K[n-1]); pour vérif
 //}
