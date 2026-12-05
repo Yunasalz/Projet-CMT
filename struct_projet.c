@@ -35,8 +35,9 @@ int main(int argc, char * argv[]) {
     compute_E(W, E, n);
 
     for (int i=0; i<n; i++){
-        m[i] = (struct merlus){age[i], W[i], I[i], E[i], G[i], GSI[i], K[i], Cd[i], 0.0};
+        m[i] = (struct merlus){ W[i], age[i], I[i], E[i], G[i], GSI[i], K[i], Cd[i], 0.0};
     } 
+    printf("I = %f, Cd = %f, dt = %d\n", m[1].I, m[1].Cd, dt);
 
     for (int i = 0; i < n; i++) {
         //printf("GSI[%d] = %f, Cd[%d] = %f\n", i, GSI[i], i, Cd[i]);
@@ -52,16 +53,17 @@ int main(int argc, char * argv[]) {
      //for (int i = 0; i < n; i++) {
     //m[i] = (struct merlus){age[i], W[i], I[i], E[i], G[i], K[i], Cd[i], 0.0};
     
-    m[0].C = C0; // Initial concentration
+    
     double C0 = 0.0; // je me rappelle plus les autres variables on aplus besoin de les redef dcp ?
+    m[0].C = C0; // Initial concentration
     for (int i = 0; i < n - 1; i++) {
         double c= m[i].C;
         int pas= (int)round((m[i+1].age - m[i].age) / dt); // Calculate the number of steps based on age difference and dt
         for (int j = 0; j < pas; j++) { // Assuming dt = 1 year
-           c = concentrat_diff(c, &m[i], m[i+1].G); // Update concentration using the differential equation
+           c = concentration_diff(c, &m[i], m[i+1].G); // Update concentration using the differential equation
         }
         m[i + 1].C = c; // Update the next concentration
-
-}
-return 0;
+        printf("age %f : C = %f\n", m[i+1].age, m[i+1].C);
+    }
+    return 0;
 }
