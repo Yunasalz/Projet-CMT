@@ -32,7 +32,7 @@ void compute_I(const double W[], double I[], int n) {
     //printf("I[%d] = %f\n", n-1, I[n-1]); pour vérif
 void compute_GSI(double GSI[], int n) {
     for (int i=0; i<n; i++){
-        if (i<mature_age){
+        if (age[i]<mature_age){
             GSI[i] = GSI_juv; }
         else {
             GSI[i] = GSI_adulte; }
@@ -60,9 +60,9 @@ void compute_E(const double W[], double E[], int n){
 //}
 void compute_Cd(double Cd[], int n) {
     for (int i=0; i<n; i++){
-        if (i<teen_age){
+        if (age[i]<teen_age){
             Cd[i] = Cd_juv; }
-        else if (i<adult_age){
+        else if (age[i]<adult_age){
             Cd[i] = Cd_teen; }
         else {
             Cd[i] = Cd_adulte; }

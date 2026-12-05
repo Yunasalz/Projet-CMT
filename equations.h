@@ -18,10 +18,20 @@
 #define mature_age (5) //femelles=6/7 ans et males 4 ans
 #define teen_age (1)
 #define adult_age (3)
-#define dt (1) //years
+#define dt (1/365) //years
 #define C0 (0.0) //initial concentration
 
-
+struct merlus {
+    double W;
+    double age;
+    double I;
+    double E;
+    double G;
+    double GSI;
+    double K;
+    double Cd;
+    double C;
+};
 
 
 int extract_W(const char *nom_fichier, double age[], double W[]);
@@ -31,5 +41,6 @@ void compute_GSI(double GSI[], int n); // je comprend pas ou elle est elle ?
 void compute_K(const double GSI[], double K[], int n);
 void compute_E(const double W[], double E[], int n);
 void compute_Cd(double Cd[], int n);
+double concentration_diff(double C, const struct merlus*m, double G) 
 
 
