@@ -16,14 +16,14 @@ int main(int argc, char * argv[]) {
     double E[MAX_POINTS];
     double K[MAX_POINTS];
     double Cd[MAX_POINTS];
-    struct merlus m[MAX_POINTS];
+    struct hake h[MAX_POINTS];
 
     int n = extract_W("merlu_age_poids(Feuil1).csv", age, W);
     if (n <= 0) {
        printf("Erreur d'ouverture ou fichier vide.\n");
        return 1;
     }
-    
+
     compute_I(W, I, n);
     compute_G( W, age, G, n);
     compute_GSI(age,GSI, n);
@@ -31,17 +31,17 @@ int main(int argc, char * argv[]) {
     compute_K(GSI, K, n); 
     compute_Cd(age,Cd, n);
     for (int i=0; i<n; i++){
-        m[i] = (struct merlus){ W[i], age[i], I[i], E[i], G[i], GSI[i], K[i], Cd[i], 0.0};
+        h[i] = (struct hake){ W[i], age[i], I[i], E[i], G[i], GSI[i], K[i], Cd[i], 0.0};
     } 
 
     for (int i = 0; i < n - 1; i++) {
-        double c= m[i].C;
-        int pas= (int)round((m[i+1].age - m[i].age) / dt); // Calculate the number of steps based on age difference and dt
+        double c= h[i].C;
+        int pas= (int)round((h[i+1].age - h[i].age) / dt); // Calculate the number of steps based on age difference and dt
         for (int j = 0; j < pas; j++) { // Assuming dt = 1 year
-           c= concentration_diff(c, &m[i], m[i+1].G); // Update concentration using the differential equation
+           c= concentration_diff(c, &h[i], h[i+1].G); // Update concentration using the differential equation
         }
-        m[i + 1].C = c; // Update the next concentration
-        //printf("age %f : C = %f\n", m[i+1].age, m[i+1].C);
+        h[i + 1].C = c; // Update the next concentration
+        //printf("age %f : C = %f\n", h[i+1].age, h[i+1].C);
     }
     return 0;
 }
