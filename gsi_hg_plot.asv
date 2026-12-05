@@ -36,8 +36,9 @@ xlabel('Ingestion rate (I)'); ylabel('Concentration (C)');
 title('Concentration C vs Ingestion rate I');
 grid on;
 
-% Concentration selon la croissance
+% Ingestion selon le poids 
 subplot(2, 2, 4);
+<<<<<<< HEAD
 plot(G, C, '-g', 'LineWidth', 1.5);
 xlabel('Growth rate (G)'); ylabel('Concentration (C)');
 title('Concentration C vs Growth rate G');
@@ -52,4 +53,10 @@ Conc_max= max(data.C);
 Max_intake_child = TVR * W_child/Conc_max;
 Max_intake_woman = TVR * W_woman/Conc_max;
 Max_intake_man = TVR * W_man/Conc_max;
+yline(Max_intake_child,'')
 
+
+plot(W, I, '-m', 'LineWidth', 1.5);
+xlabel('Weight (W)'); ylabel('Ingestion rate (I)');
+title('Ingestion rate I vs Weight W');
+grid on;
