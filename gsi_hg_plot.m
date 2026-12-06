@@ -55,24 +55,19 @@ title('BMF vs Age');
 grid on;
 
 %Mercury weekly intake threshold
-TVR = 1.3;
-W_child= 25;
-W_woman = 65;
-W_man = 81;
-Conc_max=(data.C);
-Max_intake_child = TVR * W_child/Conc_max;
-Max_intake_woman = TVR * W_woman/Conc_max;
-Max_intake_man = TVR * W_man/Conc_max;
-
-
-figure('Name', 'mercury weekly intake threshold', 'Color', 'white');
-hold on 
-yline(Max_intake_child, 'r--', 'Enfant (25 kg)', 'LineWidth', 1.5);
-yline(Max_intake_woman, 'b--', 'Femme (65 kg)', 'LineWidth', 1.5);
-yline(Max_intake_man,   'k--', 'Homme (81 kg)', 'LineWidth', 1.5);
-plot(age, '-g','LineWidth', 1.5);
-xlabel('Weight (W)'); ylabel('Concentration (C)');
-title('Concentration C vs Weight W ')
+TRV= 1.3; %ug/kg/week, limit value of mercury intake
+BW=[25,65,80]; %Weight of a child, woman, man kg
+portion = 120; %weekly portion of hake -> HYPOTHESIS !!! in g
+proportion = (C * portion ./ BW) ./TRV *100 ; %pourcentage que représente 
+%une portion de merlu par rapport au max total de mercure intake par
+%semaine
+subplot(2,2,2);
+plot(age,proportion, '-s','LineWidth',1.5);
+legend('Child', 'Woman', 'Man');
+xlabel('Age (years)');
+ylabel('% of weekly recommanded intake of Hg');
+title('% vs Age');
+grid on;
 
 
 
