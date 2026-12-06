@@ -46,9 +46,9 @@ grid on;
 figure('Name', 'Consequence of results', 'Color', 'white');
 
 %Pour voir l'impact du regime alimentaire
-BMF = C./Cd; %if BMF>1, there is more Hg in hake than in its food
+BMF = C(2:end)./Cd(1:end-1); %if BMF>1, there is more Hg in hake than in its food
 subplot(2,2,1);
-plot(age, BMF, '-o', 'LineWidth',1.5);
+plot(age(2:end), BMF, '-o', 'LineWidth',1.5);
 xlabel('Age (years)'); ylabel('Biomagnification factor (BMF)');
 yline(1, '-k', 'threshold'); 
 title('BMF vs Age');
