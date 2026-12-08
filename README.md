@@ -4,7 +4,7 @@
 
 (Describe the purpose of the program.)
 
-Major pollutants such as mercury (Hg) are becoming increasingly common in the natural environment. They can therefore enter the food chain and start to accumulate gradually at different links. This means that these pollutants can have a very important impact on the different organisms living in each environment. The hake is one of the many fish that is affected by water contamination. The goal of our program is to determine the extent of the bioaccumulation of Hg and show how it depends on the hake's weight. With our code, we are able to model and plot this relation. 
+Major pollutants such as mercury (Hg) are becoming increasingly common in the natural environment. They can therefore enter the food chain and start to accumulate gradually at different links. This means that these pollutants can have a very important impact on the different organisms living in each environment. The hake is one of the many fish that is affected by water contamination. The goal of our program is to determine the extent of the bioaccumulation of Hg and show how it depends on the hake's weight and diet. The code only requires few additional data from potential users, the hake's weight and corresponding age. This allows to resolve the model and plot the relation between the mercury concentration in the hake and its age.   (With our code, we are able to model and plot this relation.) 
 
 ### Input files
 
