@@ -57,6 +57,13 @@ void compute_E(const double W[], double E[], int n){
     }}
     //printf("E[%d] = %f\n", n-1, E[n-1]); pour vérif
 //}
+
+void compute_L(const double W[], double L[], int n) {
+    for (int i=0; i<n; i++){
+        L[i] = alpha * pow(W[i], beta);
+    }}
+    //printf("L[%d] = %f\n", n-1, L[n-1]); pour vérif
+    
 void compute_Cd( const double age[], double Cd[], int n) {
     for (int i=0; i<n; i++){
         if (age[i]<teen_age){
@@ -68,6 +75,6 @@ void compute_Cd( const double age[], double Cd[], int n) {
         }
 }
 
-    
+
 
 

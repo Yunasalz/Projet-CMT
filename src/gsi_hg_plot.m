@@ -46,19 +46,28 @@ grid on;
 figure('Name', 'Consequence of results', 'Color', 'white');
 
 %Pour voir l'impact du regime alimentaire
-BMF = C./Cd; %if BMF>1, there is more Hg in hake than in its food
+BMF = C(2:end)./Cd(1:end-1); %if BMF>1, there is more Hg in hake than in its food
 subplot(2,2,1);
-plot(age, BMF, '-o', 'LineWidth',1.5);
+plot(age(2:end), BMF, '-o', 'LineWidth',1.5);
 xlabel('Age (years)'); ylabel('Biomagnification factor (BMF)');
 yline(1, '-k', 'threshold'); 
 title('BMF vs Age');
 grid on;
 
 %Mercury weekly intake threshold
-TW= 1.3; %ug/kg/week, limit value of mercury intake
+TRV= 1.3; %ug/kg/week, limit value of mercury intake
 BW=[25,65,80]; %Weight of a child, woman, man kg
-portion = 150; %weekly portion of hake -> HYPOTHESIS !!! in g
-proportion = C * portion 
+portion = 120; %weekly portion of hake -> HYPOTHESIS !!! in g
+proportion = (C * portion ./ BW) ./TRV *100 ; %pourcentage que représente 
+%une portion de merlu par rapport au max total de mercure intake par
+%semaine
+subplot(2,2,2);
+plot(age,proportion, '-s','LineWidth',1.5);
+legend('Child', 'Woman', 'Man');
+xlabel('Age (years)');
+ylabel('% of weekly recommanded intake of Hg');
+title('% vs Age');
+grid on;
 
 
 
