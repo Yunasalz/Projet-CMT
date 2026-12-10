@@ -7,14 +7,10 @@
 #define gamma (0.066)
 #define phi (0.0029)
 #define Q ((0.59+0.12)/2)
-#define temperature (13)
 #define Ixm (0.1312)
 #define f (0.786)
 #define GSI_adulte  (0.0663)
 #define GSI_juv (0.0028)
-#define Cd_adulte (0.27)
-#define Cd_juv (0.04) //microgramme/gramme
-#define Cd_teen (0.018)
 #define mature_age (5) //femelles=6/7 ans et males 4 ans
 #define teen_age (1)
 #define adult_age (3)
@@ -39,6 +35,7 @@ void compute_G(const double W[], const double age[], double G[], int n);
 void compute_GSI(const double age[], double GSI[], int n); // je comprend pas ou elle est elle ?
 void compute_K(const double GSI[], double K[], int n);
 void compute_E(const double W[], double E[], int n);
+int extract_Cd(const char *name_file ,double *cd_juv, double *cd_teen, double *cd_adult);
 void compute_Cd( const double age[], double Cd[], int n);
 double concentration_diff(double C, const struct hake *h, double G);
 
