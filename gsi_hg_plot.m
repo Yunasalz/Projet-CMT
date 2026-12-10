@@ -21,12 +21,12 @@ figure('Name', 'Hake Simulation Results', 'Color', 'white');
 subplot(1, 2, 1); 
 hold on
 for k = 1:nR
-    plot(R(k).age, R(k).C, 'LineWidth', 2, 'Color', couleurs(k,:), 'DisplayName', R(k).label);
+    plot(R(k).age, R(k).C, 'LineWidth', 2, 'Color', colors(k,:), 'DisplayName', R(k).label);
 end
 yline(0.10,'--g', 'no risk');
 yline(0.3, '--k', 'low risk');
 yline(0.5, '--r', 'moderate risk');
-yline(2,'--o', 'high risk');
+yline(2,'--m', 'high risk');
 xlabel('Age (years)'); ylabel('C (ug Hg / g)');
 title('Evolution of C according to age');
 legend('Location', 'northwest'); 
@@ -36,7 +36,7 @@ grid on
 subplot(1, 2, 2); 
 hold on
 for k = 1:nR
-    plot(R(k).W, R(k).C, 'LineWidth', 2, 'Color', couleurs(k,:), 'DisplayName', R(k).label);
+    plot(R(k).W, R(k).C, 'LineWidth', 2, 'Color', colors(k,:), 'DisplayName', R(k).label);
 end
 xlabel('Weight (g)'); ylabel('C (ug Hg / g)');
 title('Evolution of C according to weight');
@@ -48,7 +48,7 @@ figure('Name','BMF', 'Color', 'white');
 hold on;
 for k = 1:nR
     BMF = R(k).C ./ R(k).Cd;
-    plot(R(k).age, BMF, 'LineWidth',2,'Color', couleurs(k,:), 'DisplayName', R(k).label);
+    plot(R(k).age, BMF, 'LineWidth',2,'Color', colors(k,:), 'DisplayName', R(k).label);
 end
 yline(1, '--k', 'BMF = 1');
 xlabel('Age (years)'); 
@@ -59,7 +59,7 @@ grid on
 
 %Dépasser valeur de ref
 thresholds = [0.10, 0.30, 0.50, 2.00]; % ug/g ww
-labels_seuils = {'low risk (>= 0.10)','moderate risk (>= 0.30)', ...
+labels_seuils = {'no risk (<=0.10)','low risk (>= 0.10)','moderate risk (>= 0.30)', ...
     'high risk (>= 0.50)','severe risk (>= 2.00)'};
 for k = 1:nR
     C_max = max(R(k).C);
@@ -117,7 +117,7 @@ for p = 1: numel(BW)
         proportion = (R(k).C*portion ./BW(p))./TRV*100;
         plot(R(k).age, proportion, 'LineWidth',2,'Color',colors(k,:), 'DisplayName', R(k).label);
     end
-    yline(100, '--r', 'Tolerable dose', 1.5);
+    yline(100, '--r', 'Tolerable dose','LineWidth', 1.5);
     xlabel('Hake age (years)');
     ylabel('proportion of weekly tolerable dose');
     title(profils{p});
