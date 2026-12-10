@@ -16,15 +16,19 @@ for k = 1:nR
     R(k).Cd=s.Cd;
     R(k).C=s.C;
     R(k).label = sprintf('%s (%g °C)', regions(k), s.temperature(1));
-
+end
 
 figure('Name', 'Hake Simulation Results', 'Color', 'white');
 %Concentration vs age
 subplot(1, 2, 1); 
 hold on
 for k = 1:nR
-    plot(R(k).age, R(k).C, 'LineWidth', 2, 'Color', couleurs(k,:), 'Display', D(k).label);
+    plot(R(k).age, R(k).C, 'LineWidth', 2, 'Color', couleurs(k,:), 'DisplayName', R(k).label);
 end
+yline(0.10,'--g', 'no risk');
+yline(0.3, '--k', 'low risk');
+yline(0.5, '--r', 'moderate risk');
+yline(2,'--o', 'high risk');
 xlabel('Age (years)'); ylabel('C (ug Hg / g)');
 title('Evolution of C according to age');
 legend('Location', 'northwest'); 
@@ -34,13 +38,42 @@ grid on
 subplot(1, 2, 2); 
 hold on
 for k = 1:nR
-    plot(R(k).W, R(k).C, 'LineWidth', 2, 'Color', couleurs(k,:), 'Display', D(k).label);
+    plot(R(k).W, R(k).C, 'LineWidth', 2, 'Color', couleurs(k,:), 'DisplayName', R(k).label);
 end
 xlabel('Weight (g)'); ylabel('C (ug Hg / g)');
 title('Evolution of C according to weight');
 legend('Location', 'northwest'); 
 grid on
 
+%Biomagnification factor
+figure('Name','BMF', 'Color', 'white');
+hold on;
+for k = 1:nR
+    BMF = R(k).C ./ R(k).Cd;
+    plot(R(k).age, BMF, 'LineWidth',2,'Color', couleurs(k,:), 'DisplayName', R(k).label);
+end
+yline(1, '--k', 'BMF = 1');
+xlabel('Age (years)'); 
+ylabel('BMF = C / Cd');
+title('Evolution of BMF according to age');
+legend('Location', 'northwest'); 
+grid on
+
+%Dépasser valeur de ref
+thresholds = [0.10, 0.30, 0.50, 2.00]; % ug/g ww
+labels_seuils = {'low risk (>= 0.10)','moderate risk (>= 0.30)', ...
+    'high risk (>= 0.50)','severe risk (>= 2.00)'};
+for k = 1:nR
+    fprintf('\nRegion : %s (C max = %.3f ug/g)\n', R(k).nom, max(R(k).C)); 
+    for s = 1:numel(thresholds)
+        idx = find(D(k).C >= thresholds(s), 1); 
+        if isempty(idx)
+            fprintf(' - %-24s : jamais atteint\n', labels_seuils{s});
+        else
+            fprintf('  - %-24s : a partir de %.1f ans\n', labels_seuils{s}, D(k).age(idx));
+        end
+    end
+end
 %subplot(2, 2, 1);
 %plot(age, C, '-b', 'LineWidth', 1.5);
 %xlabel('Age'); ylabel('Concentration (C)');
@@ -70,14 +103,6 @@ grid on
 
 %figure('Name', 'Consequence of results', 'Color', 'white');
 
-%Pour voir l'impact du regime alimentaire
-BMF = C(2:end)./Cd(1:end-1); %if BMF>1, there is more Hg in hake than in its food
-subplot(2,2,1);
-plot(age(2:end), BMF, '-o', 'LineWidth',1.5);
-xlabel('Age (years)'); ylabel('Biomagnification factor (BMF)');
-yline(1, '-k', 'threshold'); 
-title('BMF vs Age');
-grid on;
 
 %Mercury weekly intake threshold
 TRV= 1.3; %ug/kg/week, limit value of mercury intake
