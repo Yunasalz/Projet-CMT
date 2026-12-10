@@ -17,7 +17,6 @@ int main(int argc, char * argv[]) {
     double E[MAX_POINTS];
     double G[MAX_POINTS];
     double GSI[MAX_POINTS];
-    double E[MAX_POINTS];
     double K[MAX_POINTS];
     double Cd[MAX_POINTS];
     struct hake h[MAX_POINTS];
@@ -53,7 +52,7 @@ int main(int argc, char * argv[]) {
         }
         extract_Cd(regions[r], &cd_juv, &cd_teen, &cd_adult);
         compute_E(W, temperatures[r], E, n_weight);
-        compute_Cd(age,Cd, n_weight, cd_juv, cd_teen, cd_adult);
+        compute_Cd(age,n_weight,Cd, cd_juv, cd_teen, cd_adult);
         for (int k=0; k<n_weight; k++){
             h[k] = (struct hake){ W[k], age[k], I[k], E[k], G[k], GSI[k], K[k], Cd[k], 0.0};} 
         for (int i = 0; i < n_weight - 1; i++) {

@@ -81,7 +81,7 @@ int extract_Cd(const char *name_file, double *cd_juv, double *cd_teen, double *c
   
 }
 
-void compute_Cd( const double age[], int n,double Cd[], double cd_juv, double cd_teen, double cd_adult) {
+void compute_Cd( const double age[], const int n,double Cd[], double cd_juv, double cd_teen, double cd_adult) {
     for (int i=0; i<n; i++){
         if (age[i]<teen_age){
             Cd[i] = cd_juv; }

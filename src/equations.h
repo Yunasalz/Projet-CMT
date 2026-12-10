@@ -34,9 +34,9 @@ void compute_I(const double W[], double I[], int n);
 void compute_G(const double W[], const double age[], double G[], int n);
 void compute_GSI(const double age[], double GSI[], int n); // je comprend pas ou elle est elle ?
 void compute_K(const double GSI[], double K[], int n);
-void compute_E(const double W[], double E[], int n);
+void compute_E(const double W[], const double temperature, double E[], int n);
 int extract_Cd(const char *name_file ,double *cd_juv, double *cd_teen, double *cd_adult);
-void compute_Cd( const double age[], double Cd[], int n);
+void compute_Cd( const double age[], const int n,double Cd[], double cd_juv, double cd_teen, double cd_adult);
 double concentration_diff(double C, const struct hake *h, double G);
 
 //risk assessment
