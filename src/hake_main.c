@@ -21,11 +21,11 @@ int main(int argc, char * argv[]) {
     double Cd[MAX_POINTS];
     struct hake h[MAX_POINTS];
 
-    const char *regions[] = {"Bay_of_Biscay_cd.csv", "West_atlantic_cd.csv", "Patagonia_cd.csv", "South_africa_cd.csv"};
+    const char *regions[] = {"data/Bay_of_Biscay_cd.csv", "data/West_atlantic_cd.csv", "data/Patagonia_cd.csv", "data/South_africa_cd.csv"};
     int n_regions = sizeof(regions) / sizeof(regions[0]);
     double temperatures[]={13.0, 10.0, 10.0, 18.0};
 
-    int n_weight = extract_W("merlu_age_poids(Feuil1).csv", age, W);
+    int n_weight = extract_W("data/merlu_age_poids(Feuil1).csv", age, W);
     if (n_weight <= 0) {
        printf("Erreur d'ouverture ou fichier vide.\n");
        return 1;
@@ -50,7 +50,6 @@ int main(int argc, char * argv[]) {
             fclose(f_out);
             return 1;
         }
-        extract_Cd(regions[r], &cd_juv, &cd_teen, &cd_adult);
         compute_E(W, temperatures[r], E, n_weight);
         compute_Cd(age,n_weight,Cd, cd_juv, cd_teen, cd_adult);
         for (int k=0; k<n_weight; k++){
