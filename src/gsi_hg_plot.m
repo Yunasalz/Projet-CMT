@@ -1,4 +1,4 @@
-values = readtable('results.csv', 'Delimiter', ';');
+values = readtable('results/results.csv', 'Delimiter', ';');
 %disp(head(T,3));
 names = strrep(regexprep(string(values.region), '^.*/|_cd\.csv$', ''), '_', ' ');
 regions = unique(names, 'stable');
