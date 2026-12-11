@@ -21,7 +21,7 @@ int main(int argc, char * argv[]) {
     double Cd[MAX_POINTS];
     struct hake h[MAX_POINTS];
 
-    const char *regions[] = {"data/Bay_of_Biscay_cd.csv", "data/West_atlantic_cd.csv", "data/Patagonia_cd.csv", "data/South_africa_cd.csv"};
+    const char *regions[] = {"data/North_Atlantic_cd.csv", "data/West_Atlantic_cd.csv", "data/Southwest_Pacific_cd.csv", "data/Southeast_Atlantic_cd.csv"};
     int n_regions = sizeof(regions) / sizeof(regions[0]);
     double temperatures[]={13.0, 10.0, 10.0, 18.0};
 
