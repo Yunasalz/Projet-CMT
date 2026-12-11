@@ -9,11 +9,11 @@ Major pollutants such as mercury (Hg) are becoming increasingly common in the na
 Describe the input files used by the program. (Located in "data/".)
 
 For our program to function, we need the hake's weight according to its age and the concentration of mercury in hake's prey from different regions around the world. 
-For the weight/age's data of the hake, we took them from a science paper named "Le Merlu Du Golfe de Gascogne et de La Mer Celtique : Croissance, Répartition Spatiale et Bathymétrique, Ecologie Alimentaire et Assemblages" ( https://archimer.ifremer.fr/doc/00000/1247/). However, the data were only available on the form of screenshot so we reported them in a file called "merlu_age_poids(Feuil1).csv" placed in the folder "data".
+For the weight/age's data of the hake, we took them from a science paper named "Le Merlu Du Golfe de Gascogne et de La Mer Celtique : Croissance, Répartition Spatiale et Bathymétrique, Ecologie Alimentaire et Assemblages" ( https://archimer.ifremer.fr/doc/00000/1247/, page 78). However, the data were only available on the form of screenshot so we reported them in a file called "merlu_age_poids(Feuil1).csv" placed in the folder "data".
 
 For the concentration of mercury in the different preys of the hake, we didn't find files with the data specifically for hake's preys. Instead, we select from studies analyzing the concentration of mercury in various aquatic species the ones relative to hake's preys. 
 
-North Atlantic : As a juvenile, the hake eats mostly zooplankton. Then, as a teen, it eats S. pilchardus-L. Finally as an adult, its food regime is mainly composed of M. poutassou-L.(https://www.sciencedirect.com/science/article/pii/S0025326X12000926?via%3Dihub)
+North Atlantic : As a juvenile, the hake eats mostly zooplankton. Then, as a teen, it eats S. pilchardus-L. Finally as an adult, its food regime is mainly composed of M. poutassou-L.(https://www.sciencedirect.com/science/article/pii/S0025326X12000926?via%3Dihub, table 4)
 
 West Atlantic : As a juvenile, the hake eats mostly Nekton (8mm). Then, as a teen, it eats Atlantic Mackerel. Finally as an adult, its food regime is mainly composed of Atlantic Herring.(https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0197220)  
 
