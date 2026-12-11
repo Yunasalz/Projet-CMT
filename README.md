@@ -17,12 +17,12 @@ North Atlantic : As a juvenile, the hake eats mostly zooplankton. Then, as a tee
 
 West Atlantic : As a juvenile, the hake eats mostly Nekton (8mm). Then, as a teen, it eats Atlantic Mackerel. Finally as an adult, its food regime is mainly composed of Atlantic Herring.(https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0197220, table 3)  
 
-Southeast Atlantic : As a juvenile, the hake eats mostly crustaceans (https://www.frontiersin.org/journals/fish-science/articles/10.3389/frish.2026.1734136/full). Then, as a teen, it eats Sardine. Finally as an adult, its food regime is mainly composed of Mackerel. (https://www.researchgate.net/publication/343022004_Mercury_in_Fish_Information_for_South_Africa_-A_Summary)
+Southeast Atlantic : As a juvenile, the hake eats mostly crustaceans (https://www.frontiersin.org/journals/fish-science/articles/10.3389/frish.2026.1734136/full, ). Then, as a teen, it eats Sardine. Finally as an adult, its food regime is mainly composed of Mackerel. (https://www.researchgate.net/publication/343022004_Mercury_in_Fish_Information_for_South_Africa_-A_Summary)
 
 
 Southwest Pacific: As a juvenile, the hake eats mostly zooplankton. Then, as a teen, it eats S. pilchardus-L. Finally as an adult, its food regime is mainly composed of M. poutassou-L.
 
-We placed all these data in the folder "data", respectively in the files "North_Atlantic_cd.csv", "West_Atlantic_cd.csv", "Southwest_Pacific_cd.csv" and "Southeast_Atlantic_cd.csv".
+We placed all these data in the folder "data", respectively in the files "North_Atlantic_cd.csv", "West_Atlantic_cd.csv", "Southeast_Atlantic_cd.csv" and "Southwest_Pacific_cd.csv".
 
 
 
