@@ -6,4 +6,4 @@ export PATH="/c/msys64/ucrt64/bin:$PATH"
 
 gcc -Wall -O2 -o hake_main.exe ../src/hake_main.c ../src/equations.c ../src/equ_diff.c -lm
 ./hake_main.exe > ../results/results.csv
-"$MATLAB_EXE" -nosplash -nodesktop -r "addpath('..'); gsi_hg_plot; pause;"
+"$MATLAB_EXE" -nosplash -nodesktop -r "addpath('../src'); gsi_hg_plot; pause;"
