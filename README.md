@@ -13,7 +13,9 @@ For the weight/age's data of the hake, we took them from a science paper named "
 
 For the concentration of mercury in the different preys of the hake, we didn't find files with the data specifically for hake's preys. Instead, we select from studies analyzing the concentration of mercury in various aquatic species the ones relative to hake's preys. 
 
-North Atlantic : 
+North Atlantic : As a juvenile, the hake eats mostly zooplankton. Then, as a teen, it eats S. pilchardus-L. Finally as an adult, its food regime is mainly composed of M. poutassou-L.https://www.sciencedirect.com/science/article/pii/S0025326X12000926?via%3Dihub
+
+
 
 ### Output files
 
