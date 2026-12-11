@@ -23,10 +23,10 @@ hold on
 for k = 1:nR
     plot(R(k).age, R(k).C, 'LineWidth', 2, 'Color', colors(k,:), 'DisplayName', R(k).label);
 end
-yline(0.10,'--g', 'no risk');
-yline(0.3, '--k', 'low risk');
-yline(0.5, '--r', 'moderate risk');
-yline(2,'--m', 'high risk');
+yline(0.10, '--g', 'no risk', 'HandleVisibility', 'off');
+yline(0.3,  '--k', 'low risk', 'HandleVisibility', 'off');
+yline(0.5,  '--r', 'moderate risk', 'HandleVisibility', 'off');
+yline(2,    '--m', 'high risk', 'HandleVisibility', 'off');
 xlabel('Age (years)'); ylabel('C (ug Hg / g)');
 title('Evolution of C according to age');
 legend('Location', 'northwest'); 
@@ -50,7 +50,7 @@ for k = 1:nR
     BMF = R(k).C ./ R(k).Cd;
     plot(R(k).age, BMF, 'LineWidth',2,'Color', colors(k,:), 'DisplayName', R(k).label);
 end
-yline(1, '--k', 'BMF = 1');
+yline(1, '--k', 'BMF = 1', 'HandleVisibility', 'off');
 xlabel('Age (years)'); 
 ylabel('BMF = C / Cd');
 title('Evolution of BMF according to age');
