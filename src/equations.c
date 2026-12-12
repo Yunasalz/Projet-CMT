@@ -53,6 +53,12 @@ void compute_E(const double W[], const double temperature,double E[], int n){
      for (int i=0; i<n; i++){
         E[i] = phi * pow(W[i], beta) * exp(gamma * temperature);
     }}
+
+void compute_L(const double W[], double L[], int n) {
+    for (int i=0; i<n; i++){
+       L[i] = pow(W[i] / 0.005134, 1.0 / 3.07439);
+    }
+}
     
 int extract_Cd(const char *name_file, double *cd_juv, double *cd_teen, double *cd_adulte) {
     FILE *file = fopen(name_file, "r");
