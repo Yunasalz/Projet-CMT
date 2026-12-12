@@ -11,6 +11,7 @@ for k = 1:nR
     R(k).name = regions(k);
     R(k).age = s.age;
     R(k).W= s.W;
+    R(k).L= s.L;
     R(k).Cd=s.Cd;
     R(k).C=s.C;
     R(k).label = sprintf('%s (%g °C)', regions(k), s.temperature(1));
@@ -53,14 +54,14 @@ end
 
 fclose(file_avg);
 
-% Concentration vs weight
+% Concentration vs size
 subplot(1, 2, 2); 
 hold on
 for k = 1:nR
-    plot(R(k).W, R(k).C, 'LineWidth', 2, 'Color', colors(k,:), 'DisplayName', R(k).label);
+    plot(R(k).L, R(k).C, 'LineWidth', 2, 'Color', colors(k,:), 'DisplayName', R(k).label);
 end
-xlabel('Weight (g)'); ylabel('C (ug Hg / g)');
-title('Evolution of C according to weight');
+xlabel('Size (cm)'); ylabel('C (ug Hg / g)');
+title('Evolution of C according to size');
 legend('Location', 'northwest'); 
 grid on
 
