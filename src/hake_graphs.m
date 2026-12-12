@@ -121,7 +121,7 @@ for p = 1: numel(BW)
     subplot(1, numel(BW),p);
     hold on
     for k = 1:nR
-        proportion = (R(k).C*portion ./BW(p))./TRV*100; 
+        proportion = (R(k).C*portion ./BW(p))./TRV*100; %proportion = (C*portion/BW)/TRV*100
         plot(R(k).age, proportion, 'LineWidth',2,'Color',colors(k,:), 'DisplayName', R(k).label);
     end
     yline(100, '--r', 'Tolerable dose', 'LineWidth', 1.5, 'HandleVisibility', 'off');
