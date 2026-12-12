@@ -1,2 +1,0 @@
-Erreur d'ouverture du fichier.
-Erreur d'ouverture ou fichier vide.

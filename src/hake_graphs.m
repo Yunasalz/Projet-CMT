@@ -1,11 +1,11 @@
 
 values = readtable('results/results.csv', 'Delimiter', ';');
-%disp(head(T,3));
 names = strrep(regexprep(string(values.region), '^.*/|_cd\.csv$', ''), '_', ' ');
 regions = unique(names, 'stable');
-nR = numel(regions);
-colors = lines(nR);
+nR = numel(regions); %number of regions
+colors = lines(nR); 
 
+%Values extraction
 for k = 1:nR
     s = sortrows(values(names==regions(k), :), 'age');
     R(k).name = regions(k);
@@ -16,7 +16,14 @@ for k = 1:nR
     R(k).label = sprintf('%s (%g °C)', regions(k), s.temperature(1));
 end
 
+%Output directory for the generated figures
+fig_dir = fullfile('results', 'figures');
+if ~exist(fig_dir, 'dir')
+    mkdir(fig_dir);
+end
+
 figure('Name', 'Hake Simulation Results', 'Color', 'white');
+
 %Concentration vs age
 subplot(1, 2, 1); 
 hold on
@@ -43,24 +50,33 @@ title('Evolution of C according to weight');
 legend('Location', 'northwest'); 
 grid on
 
+exportgraphics(gcf, fullfile(fig_dir, 'hake_simulation_results.png'), 'Resolution', 200);
+
 %Biomagnification factor
 figure('Name','BMF', 'Color', 'white');
 hold on;
 for k = 1:nR
-    BMF = R(k).C ./ R(k).Cd;
+    BMF = R(k).C ./ R(k).Cd; % BMF = C/Cd
     plot(R(k).age, BMF, 'LineWidth',2,'Color', colors(k,:), 'DisplayName', R(k).label);
 end
 yline(1, '--k', 'BMF = 1', 'HandleVisibility', 'off');
 xlabel('Age (years)'); 
-ylabel('BMF = C / Cd');
+ylabel('BMF');
 title('Evolution of BMF according to age');
 legend('Location', 'northwest'); 
 grid on
 
-%Dépasser valeur de ref
+exportgraphics(gcf, fullfile(fig_dir, 'bmf_vs_age.png'), 'Resolution', 200);
+
+%Categorization of the regions between the different mercury thresholds
 thresholds = [0.10, 0.30, 0.50, 2.00]; % ug/g ww
 labels_seuils = {'no risk (<=0.10)','low risk (>= 0.10)','moderate risk (>= 0.30)', ...
     'high risk (>= 0.50)','severe risk (>= 2.00)'};
+out_dir = 'results';
+if ~exist(out_dir, 'dir')
+    mkdir(out_dir);
+end
+fid = fopen(fullfile(out_dir, 'risk_summary.txt'), 'w');
 for k = 1:nR
     C_max = max(R(k).C);
     categorie = labels_seuils{1};
@@ -70,54 +86,31 @@ for k = 1:nR
         end
     end
     fprintf('Region %s -> %s\n', R(k).name, categorie);
+    if fid ~= -1
+        fprintf(fid, 'Region %s -> %s\n', R(k).name, categorie);
+    end
 end
-%subplot(2, 2, 1);
-%plot(age, C, '-b', 'LineWidth', 1.5);
-%xlabel('Age'); ylabel('Concentration (C)');
-%title('Evolution of C according to age');
-%grid on;
-
-% Concentration selon le poids
-%subplot(2, 2, 2);
-%plot(W, C, '-r', 'LineWidth', 1.5);
-%xlabel('Weight (W)'); ylabel('Concentration (C)');
-%title('Concentration C vs Weight W');
-%grid on;
-
-% Concentration selon l'ingestion
-%subplot(2, 2, 3);
-%plot(I, C, '-m', 'LineWidth', 1.5);
-%xlabel('Ingestion rate (I)'); ylabel('Concentration (C)');
-%title('Concentration C vs Ingestion rate I');
-%grid on;
-
-% Ingestion selon le poids 
-%subplot(2, 2, 4);
-%plot(W, I, '-g', 'LineWidth', 1.5);
-%xlabel('Weight (W)'); ylabel('Ingestion rate (I)');
-%title('Ingestion rate I vs Weight W');
-%grid on;
-
-%figure('Name', 'Consequence of results', 'Color', 'white');
+if fid ~= -1
+    fclose(fid);
+end
 
 
-%Mercury weekly intake threshold
-TRV= 1.3; %ug/kg/week, limit value of mercury intake
-BW=[25 65 80];%Weight of a child, woman, man kg
-profils = {'Child (25kg)','Woman (65kg)', 'Man(80kg)'};
-portion = 120; %weekly portion of hake -> HYPOTHESIS !!! in g
- %pourcentage que représente 
-%une portion de merlu par rapport au max total de mercure intake par
-%semaine
+%Human health risk based on weekly mercury intake
+TRV= 1.3; %ug/kg/week, limit value of weekly mercury intake
+BW=[25 65 80];%Weight of a child, woman, man in kg
+profils = {'Child (25kg)','Woman (65kg)','Man (80kg)'};
+portion = 120; %hypothetical weekly hake portion 
+
 figure('Name', 'Human Risk', 'Color', 'white');
+%proportion = proportion of the weekly mercury intake a portion of hake represents
 for p = 1: numel(BW)
     subplot(1, numel(BW),p);
     hold on
     for k = 1:nR
-        proportion = (R(k).C*portion ./BW(p))./TRV*100;
+        proportion = (R(k).C*portion ./BW(p))./TRV*100; 
         plot(R(k).age, proportion, 'LineWidth',2,'Color',colors(k,:), 'DisplayName', R(k).label);
     end
-    yline(100, '--r', 'Tolerable dose','LineWidth', 1.5);
+    yline(100, '--r', 'Tolerable dose', 'LineWidth', 1.5, 'HandleVisibility', 'off');
     xlabel('Hake age (years)');
     ylabel('proportion of weekly tolerable dose');
     title(profils{p});
@@ -127,6 +120,7 @@ for p = 1: numel(BW)
     end
 end
 
+exportgraphics(gcf, fullfile(fig_dir, 'human_risk.png'), 'Resolution', 200);
 
 
 
