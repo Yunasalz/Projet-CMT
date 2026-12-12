@@ -37,7 +37,7 @@ int main(int argc, char * argv[]) {
         printf("Error while creating results.csv.\n");
         return 1;
     }
-    fprintf(f_out, "region;temperature;age;W;I;G;GSI;E;K;Cd;C\n");
+    fprintf(f_out, "region;temperature;age;W;I;E;G;GSI;K;Cd;C\n");
 
     // Loop through each region
     for (int r = 0; r < n_regions; r++) {
