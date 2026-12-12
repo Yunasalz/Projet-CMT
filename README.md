@@ -43,16 +43,20 @@ Our code was tested on macOS and Windows and is compatible with Linux. We used t
 
 ### Build
 
-Describe how the C program should be compiled (using gcc or mex). The executable or shared object file can be placed in the "bin/" directory.
-Firstly, in the file "bin/run_prog.sh", it needs to change for the variable MATLAB_EXE to replace it by the one to access to Matlab on your computer. Then on your terminal, you need to write :
-cd bin ???
-gcc equations.c equ_diff.c hake_main.c -o hake_main.c
+To use our program, it depends on the exploitation system that you have. For all the system, you need to change the pathway in MATLAB_EXE by the one to access at Matlab on your computer. If you work with Windows, you need to let the command "export PATH="/c/msys64/ucrt64/bin:$PATH" " in order to use gcc. 
+For MacOs and Linux, you have to delete or put into comment the command "export PATH="/c/msys64/ucrt64/bin:$PATH". Moreover, in the terminal, you have to write "chmod +x bin/run_prog.sh" before running the program. 
+
 
 ### Execute
 
 To execute our program, you need to write on the terminal the command :
+
+cd bin
+
 ./run_prog.sh
 The results will appear in the folder "results".
+
+This allows the program to be compiled and run at the same time.  
 
 ## Contributors
 
