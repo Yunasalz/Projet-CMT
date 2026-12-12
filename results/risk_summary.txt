@@ -1,4 +1,4 @@
 Region North Atlantic -> low risk (>= 0.10)
 Region West Atlantic -> low risk (>= 0.10)
-Region Southwest Pacific -> low risk (>= 0.10)
+Region Southwest Atlantic -> low risk (>= 0.10)
 Region Southeast Atlantic -> low risk (>= 0.10)

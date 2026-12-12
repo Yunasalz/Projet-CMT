@@ -38,6 +38,21 @@ title('Evolution of C according to age');
 legend('Location', 'northwest'); 
 grid on
 
+% Average concentration per region
+file_avg = fopen('results/average_Hg.txt', 'w');
+if file_avg == -1
+    error('Impossible d''ouvrir results/average_Hg.txt en écriture.');
+end
+
+fprintf(file_avg, 'Average C (ug Hg / g) per region:\n');
+for k = 1:nR
+    C_mean = mean(R(k).C, 'omitnan');
+    fprintf('Region %s -> average C = %.4f ug Hg / g\n', R(k).name, C_mean);
+    fprintf(file_avg, 'Region %s (%s) : %.4f ug Hg / g\n', R(k).name, R(k).label, C_mean);
+end
+
+fclose(file_avg);
+
 % Concentration vs weight
 subplot(1, 2, 2); 
 hold on
@@ -75,7 +90,7 @@ out_dir = 'results';
 if ~exist(out_dir, 'dir')
     mkdir(out_dir);
 end
-fid = fopen(fullfile(out_dir, 'risk_summary.txt'), 'w');
+file_risk = fopen(fullfile(out_dir, 'risk_summary.txt'), 'w');
 for k = 1:nR
     C_max = max(R(k).C);
     categorie = labels_seuils{1};
@@ -85,12 +100,12 @@ for k = 1:nR
         end
     end
     fprintf('Region %s -> %s\n', R(k).name, categorie);
-    if fid ~= -1
-        fprintf(fid, 'Region %s -> %s\n', R(k).name, categorie);
+    if file_risk ~= -1
+        fprintf(file_risk, 'Region %s -> %s\n', R(k).name, categorie);
     end
 end
-if fid ~= -1
-    fclose(fid);
+if file_risk ~= -1
+    fclose(file_risk);
 end
 
 
