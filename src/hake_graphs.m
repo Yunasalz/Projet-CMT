@@ -33,7 +33,6 @@ end
 yline(0.10, '--g', 'no risk', 'HandleVisibility', 'off');
 yline(0.3,  '--k', 'low risk', 'HandleVisibility', 'off');
 yline(0.5,  '--r', 'moderate risk', 'HandleVisibility', 'off');
-yline(2,    '--m', 'high risk', 'HandleVisibility', 'off');
 xlabel('Age (years)'); ylabel('C (ug Hg / g)');
 title('Evolution of C according to age');
 legend('Location', 'northwest'); 
