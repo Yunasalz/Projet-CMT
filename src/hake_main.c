@@ -21,9 +21,9 @@ int main(int argc, char * argv[]) {
     double Cd[MAX_POINTS];
     struct hake h[MAX_POINTS];
 
-    const char *regions[] = {"data/North_Atlantic_cd.csv", "data/West_Atlantic_cd.csv", "data/Southwest_Pacific_cd.csv", "data/Southeast_Atlantic_cd.csv"};
+    const char *regions[] = {"data/North_Atlantic_cd.csv", "data/West_Atlantic_cd.csv", "data/Southwest_Atlantic_cd.csv", "data/Southeast_Atlantic_cd.csv"};
     int n_regions = sizeof(regions) / sizeof(regions[0]);
-    double temperatures[]={13.0, 10.0, 10.0, 18.0};
+    double temperatures[]={13.0, 10.0, 8.0, 18.0};
 
     int n_weight = extract_W("data/merlu_age_poids(Feuil1).csv", age, W);
     if (n_weight <= 0) {
