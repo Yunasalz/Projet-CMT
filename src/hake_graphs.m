@@ -60,7 +60,7 @@ hold on
 for k = 1:nR
     plot(R(k).L, R(k).C, 'LineWidth', 2, 'Color', colors(k,:), 'DisplayName', R(k).label);
 end
-xlabel('Size (mm)'); ylabel('C (ug Hg / g)');
+xlabel('Size (cm)'); ylabel('C (ug Hg / g)');
 title('Evolution of C according to size');
 legend('Location', 'northwest'); 
 grid on
