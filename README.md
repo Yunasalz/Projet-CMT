@@ -74,7 +74,11 @@ Furthermore, we established our code on the bioaccumulation model proposed by th
 ### Code
 
 (aide des assistants à mentionner pour le shell ??)
-Our code isn't based on external existing code. However,we used AI to enhance our code. On MATLAB, the functions "strrep" and "regexprep" were given by Claude AI in order to make our plots more readable. We also used it to create the files TXT and CSV for exporting our results from MATLAB to the folder "results". On C, to extract the data from the csv files, the command "scans" was given by AI.  AI helps us to resolve some errors while running our program and to enhance the structure of our code. 
+
+Our code isn't based on external existing code.
+
+However, we used AI to enhance our code. On MATLAB, the functions "strrep" and "regexprep" were given by Claude AI in order to make our plots more readable. We also used it to create the files TXT and CSV for exporting our results from MATLAB to the folder "results". On C, to extract the data from the csv files, the command "sscanf" was given by AI.  AI helps us to resolve some errors while running our program and to enhance the structure of our code. 
+
 For the shell structure, the extraction of the data from CSV files and the resolution of the differential equation with Euler's method, we referred to examples and exercise from the course.   
 
 
