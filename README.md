@@ -43,7 +43,7 @@ Templates for .tex and .odt formats are provided in "docs/". The formatting can 
 ### Dependencies
 
 Describe the operating system, programs (MATLAB/Python/C), version numbers, and external packages that need to be installed to run the program. Canonically, it should run on the SIE Linux VDI, but if you require a different configuration (e.g., more updated MATLAB version) you can state it here.
-
+Our code was tested on macOS and Windows and is compatible with Linux. We used the compiler C/C++ and the program Matlab R2026_a (no additional configuration is needed). Moreover, we used on C the libraries <stdio.h>, <math.h>, <stdlib.h> and we create one specific to our code with all the constants and the fonctions that we create named "equations.h". Finally, a Unix-Bash- compatible shell (e.g., zsh or bash on macOS, bash via Git Bash / MSYS2 on Windows, or bash on Linux) is required to run our file "run_prog.sh" placed in the folder "bin" . 
 
 ### Build
 
