@@ -11,7 +11,7 @@
 #define f (0.786)
 #define GSI_adulte  (0.0663)
 #define GSI_juv (0.0028)
-#define mature_age (5) //femelles=6/7 ans et males 4 ans
+#define mature_age (5) 
 #define teen_age (1)
 #define adult_age (3)
 #define dt (1.0/365.0) //years
@@ -32,18 +32,13 @@ struct hake {
 int extract_W(const char *nom_fichier, double age[], double W[]);
 void compute_I(const double W[], double I[], int n);
 void compute_G(const double W[], const double age[], double G[], int n);
-void compute_GSI(const double age[], double GSI[], int n); // je comprend pas ou elle est elle ?
+void compute_GSI(const double age[], double GSI[], int n); 
 void compute_K(const double GSI[], double K[], int n);
 void compute_E(const double W[], const double temperature, double E[], int n);
 int extract_Cd(const char *name_file ,double *cd_juv, double *cd_teen, double *cd_adult);
 void compute_Cd( const double age[], const int n,double Cd[], double cd_juv, double cd_teen, double cd_adult);
 double concentration_diff(double C, const struct hake *h, double G);
 
-//risk assessment
-//TRV=1.3 %ug/kg/semaine
-//W_child=20 %kg
-//W_woman=65
-//W_man=80
-//r
+
 
 
