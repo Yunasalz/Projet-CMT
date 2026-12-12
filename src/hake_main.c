@@ -61,7 +61,7 @@ int main(int argc, char * argv[]) {
             } 
             h[i + 1].C = c;}// Update concentration using the differential equation
         for (int j=0; j<n_weight; j++){
-            fprintf(f_out, "%s;%f;%f;%f;%f;%f;%f;%f;%f;%f;%f\n", regions[r], temperatures[r], h[j].age, h[j].W, h[j].I, h[j].E, h[j].G, h[j].GSI, h[j].K, h[j].L, h[j].Cd, h[j].C);
+            fprintf(f_out, "%s;%f;%f;%f;%f;%f;%f;%f;%f;%f,%f;%f\n", regions[r], temperatures[r], h[j].age, h[j].W, h[j].I, h[j].E, h[j].G, h[j].GSI, h[j].K, h[j].L, h[j].Cd, h[j].C);
         }}// Write results to results.csv
 
     fclose(f_out);    
