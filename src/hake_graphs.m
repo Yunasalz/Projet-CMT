@@ -84,7 +84,7 @@ grid on
 exportgraphics(gcf, fullfile(fig_dir, 'bmf_vs_age.png'), 'Resolution', 200);
 
 %Categorization of the regions between the different mercury thresholds
-thresholds = [0.10, 0.30, 0.50, 2.00]; % ug/g ww
+thresholds = [0.10, 0.30, 0.50, 2.00]; % µg/g ww
 labels_seuils = {'no risk (<=0.10)','low risk (>= 0.10)','moderate risk (>= 0.30)', ...
     'high risk (>= 0.50)','severe risk (>= 2.00)'};
 out_dir = 'results';
@@ -111,7 +111,7 @@ end
 
 
 %Human health risk based on weekly mercury intake
-TRV= 1.3; %ug/kg/week, limit value of weekly mercury intake
+TRV= 1.3; %µg/kg/week, limit value of weekly mercury intake
 BW=[25 65 80];%Weight of a child, woman, man in kg
 profils = {'Child (25kg)','Woman (65kg)','Man (80kg)'};
 portion = 120; %hypothetical weekly hake portion 
