@@ -6,22 +6,21 @@ Major pollutants such as mercury (Hg) are becoming increasingly common in the na
 
 ### Input files
 
-For our program to function, we need the hake's weight according to its age and the concentration of mercury in hake's prey from different regions around the world. 
-For the weight/age's data of the hake, we took them from a science paper named "Le Merlu Du Golfe de Gascogne et de La Mer Celtique : Croissance, Répartition Spatiale et Bathymétrique, Ecologie Alimentaire et Assemblages" ( https://archimer.ifremer.fr/doc/00000/1247/, page 78). However, the data were only available on the form of screenshot so we reported them in a file called "merlu_age_poids(Feuil1).csv" placed in the folder "data".
+For our program to function, we need the hake's weight according to its age and the concentration of mercury in hake's prey from different regions around the world.  
 
-For the concentration of mercury in the different preys of the hake, we didn't find files with the data specifically for hake's preys. Instead, we select from studies analyzing the concentration of mercury in various aquatic species the ones relative to hake's preys. 
+For the weight/age's data of the hake, we took them from a science paper (page 78)[1]. However, the data were only available on the form of screenshot so we reported them in a file called "merlu_age_poids(Feuil1).csv" placed in the folder "data". 
 
-North Atlantic : As a juvenile, the hake eats mostly zooplankton. Then, as a teen, it eats S. pilchardus-L. Finally as an adult, its food regime is mainly composed of M. poutassou-L.(https://www.sciencedirect.com/science/article/pii/S0025326X12000926?via%3Dihub, table 4)
-
-West Atlantic : As a juvenile, the hake eats mostly Nekton (8mm). Then, as a teen, it eats Atlantic Mackerel. Finally as an adult, its food regime is mainly composed of Atlantic Herring.(https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0197220, table 3)  
-
-Southeast Atlantic : As a juvenile, the hake eats mostly crustaceans (https://www.frontiersin.org/journals/fish-science/articles/10.3389/frish.2026.1734136/full, figure 5). Then, as a teen, it eats Sardine. Finally as an adult, its food regime is mainly composed of Mackerel. (https://www.researchgate.net/publication/343022004_Mercury_in_Fish_Information_for_South_Africa_-A_Summary, table 4 on page 7)
-
-
-Southwest Atlantic: As a juvenile, the hake eats mostly zooplankton. Then, as a teen, it eats São Paulo Squid. Finally as an adult, its food regime is mainly composed of Rough Squad. (https://www.int-res.com/articles/theme/m512p055.pdf, page 60) 
-
-We placed all these data in the folder "data", respectively in the files "North_Atlantic_cd.csv", "West_Atlantic_cd.csv", "Southeast_Atlantic_cd.csv" and "Southwest_Atlantic_cd.csv".
-
+For the concentration of mercury in the different preys of the hake, we didn't find files with the data specifically for hake's preys. Instead, we select from studies analyzing the concentration of mercury in various aquatic species the ones relative to hake's preys.  
+ 
+North Atlantic : As a juvenile, the hake eats mostly zooplankton. Then, as a teen, it eats S. pilchardus-L. Finally as an adult, its food regime is mainly composed of M. poutassou-L (table 4).[2] 
+  
+West Atlantic : As a juvenile, the hake eats mostly Nekton (8mm). Then, as a teen, it eats Atlantic Mackerel. Finally as an adult, its food regime is mainly composed of Atlantic Herring. (table 3)[3]   
+ 
+Southeast Atlantic : As a juvenile, the hake eats mostly crustaceans (figure 5)[4]. Then, as a teen, it eats Sardine. Finally as an adult, its food regime is mainly composed of Mackerel. (table 4 on page 7) [5] 
+  
+Southwest Atlantic: As a juvenile, the hake eats mostly zooplankton. Then, as a teen, it eats São Paulo Squid. Finally as an adult, its food regime is mainly composed of Rough Squad.  (page 60) [6] 
+  
+We placed all these data in the folder "data", respectively in the files "North_Atlantic_cd.csv", "West_Atlantic_cd.csv", "Southeast_Atlantic_cd.csv" and "Southwest_Atlantic_cd.csv". 
 
 
 ### Output files
@@ -67,9 +66,12 @@ Salzmann Yuna & Thiervoz Marika
 
 ### Data sources
 
-Describe sources of data here. ??
-Our data are from "Le Merlu Du Golfe de Gascogne et de La Mer Celtique : Croissance, Répartition Spatiale et Bathymétrique, Ecologie Alimentaire et Assemblages. 2004. Université du Littoral Côte d’Opale (Dunkerque)". It is a scientific paper analyzing the behaviors and the different characteristics of hake from the Bay of Biscay and the Celtic Sea.
-Furthermore, we established our code on the bioaccumulation model proposed by the study « PREDICTING MERCURY CONCENTRATION IN FISH USING MASS BALANCE MODELS » that gave us our differential equations. 
+[1] M. Kacher, « Le merlu du golfe de Gascogne et de la mer Celtique : croissance, répartition spatiale et bathymétrique, écologie alimentaire et assemblages », Ifremer, https://archimer.ifremer.fr/doc/00000/1247/ 
+[2] M. Harmelin-Vivien et al., « Differential biomagnification of PCB, PBDE, Hg and radiocesium in the food web of the European hake from the NW Mediterranean », Mar. Pollut. Bull., vol. 64, no 5, p. 974‑983, mai 2012. https://doi.org/10.1016/j.marpolbul.2012.02.014
+[3] G. Harding, J. Dalziel et P. Vass, « Bioaccumulation of methylmercury within the marine food web of the outer Bay of Fundy, Gulf of Maine », PLoS ONE, vol. 13, no 7, juil. 2018.  https://doi.org/10.1371/journal.pone.0197220 
+[4] M. Jairus, T. Nhiwatiwa et J. A. Iitembu, « Heavy metal trophic transfer and human health risks in the northern Benguela Current ecosystem: a review with a focus on Cape hake species (Merluccius capensis and M. paradoxus) », Front. Fish Sci., vol. 4, Art. no 1734136, août 2026 https://doi.org/10.3389/frish.2026.1734136 
+[5] V. S. Somerset, « Mercury in fish: information for South Africa – a summary », ResearchGate https://www.researchgate.net/publication/343022004_Mercury_in_Fish_Information_for_South_Africa_-A_Summary
+[6] E. Muto, L. Soares, J. Sarkis, M. Hortellani, M. Petti et T. Corbisier, « Biomagnification of mercury through the food web of the Santos continental shelf, subtropical Brazil », Mar. Ecol. Prog. Ser., vol. 512, p. 55‑69, oct. 2014. https://doi.org/10.3354/meps10892
 
 ### Code
 
