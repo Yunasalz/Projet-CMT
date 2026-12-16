@@ -34,7 +34,7 @@ end
 yline(0.10, '--g', 'no risk', 'HandleVisibility', 'off');
 yline(0.3,  '--k', 'low risk', 'HandleVisibility', 'off');
 yline(0.5,  '--r', 'moderate risk', 'HandleVisibility', 'off');
-xlabel('Age (years)'); ylabel('C (ug Hg / g)');
+xlabel('Age (years)'); ylabel('C (µg Hg / g)');
 title('Evolution of C according to age');
 legend('Location', 'northwest'); 
 grid on
@@ -45,11 +45,11 @@ if file_avg == -1
     error('Impossible d''ouvrir results/average_Hg.txt en écriture.');
 end
 
-fprintf(file_avg, 'Average C (ug Hg / g) per region:\n');
+fprintf(file_avg, 'Average C (µg Hg / g) per region:\n');
 for k = 1:nR
     C_mean = mean(R(k).C, 'omitnan');
-    fprintf('Region %s -> average C = %.4f ug Hg / g\n', R(k).name, C_mean);
-    fprintf(file_avg, 'Region %s (%s) : %.4f ug Hg / g\n', R(k).name, R(k).label, C_mean);
+    fprintf('Region %s -> average C = %.4f µg Hg / g\n', R(k).name, C_mean);
+    fprintf(file_avg, 'Region %s (%s) : %.4f µg Hg / g\n', R(k).name, R(k).label, C_mean);
 end
 
 fclose(file_avg);
@@ -60,7 +60,7 @@ hold on
 for k = 1:nR
     plot(R(k).L, R(k).C, 'LineWidth', 2, 'Color', colors(k,:), 'DisplayName', R(k).label);
 end
-xlabel('Size (cm)'); ylabel('C (ug Hg / g)');
+xlabel('Size (cm)'); ylabel('C (µg Hg / g)');
 title('Evolution of C according to size');
 legend('Location', 'northwest'); 
 grid on
