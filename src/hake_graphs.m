@@ -29,7 +29,8 @@ figure('Name', 'Hake Simulation Results', 'Color', 'white');
 subplot(1, 2, 1); 
 hold on
 for k = 1:nR
-    plot(R(k).age, R(k).C, 'LineWidth', 2, 'Color', colors(k,:), 'DisplayName', R(k).label);
+    C_age = R(k).C;
+    plot(R(k).age, C_age, 'LineWidth', 2, 'Color', colors(k,:), 'DisplayName', R(k).label);
 end
 yline(0.10, '--g', 'no risk', 'HandleVisibility', 'off');
 yline(0.3,  '--k', 'low risk', 'HandleVisibility', 'off');
@@ -47,7 +48,7 @@ end
 
 fprintf(file_avg, 'Average C (µg Hg / g) per region:\n');
 for k = 1:nR
-    C_mean = mean(R(k).C, 'omitnan');
+    C_mean = mean(R(k).C, 'omitnan'); 
     fprintf('Region %s -> average C = %.4f µg Hg / g\n', R(k).name, C_mean);
     fprintf(file_avg, 'Region %s (%s) : %.4f µg Hg / g\n', R(k).name, R(k).label, C_mean);
 end
