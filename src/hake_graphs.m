@@ -57,11 +57,13 @@ fclose(file_avg);
 % Concentration vs size
 subplot(1, 2, 2); 
 hold on
+
 for k = 1:nR
-    plot(R(k).L, R(k).C, 'LineWidth', 2, 'Color', colors(k,:), 'DisplayName', R(k).label);
+    C_muscle(k)= R(k).C/0.7; %conversion from whole body concentration to muscle concentration
+    plot(R(k).L, C_muscle(k), 'LineWidth', 2, 'Color', colors(k,:), 'DisplayName', R(k).label);
 end
 xlabel('Size (cm)'); ylabel('C (µg Hg / g)');
-title('Evolution of C according to size');
+title('Evolution of C on muscle according to size');
 legend('Location', 'northwest'); 
 grid on
 
