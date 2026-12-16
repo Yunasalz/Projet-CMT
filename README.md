@@ -67,10 +67,15 @@ Salzmann Yuna & Thiervoz Marika
 ### Data sources
 
 [1] M. Kacher, « Le merlu du golfe de Gascogne et de la mer Celtique : croissance, répartition spatiale et bathymétrique, écologie alimentaire et assemblages », Ifremer, https://archimer.ifremer.fr/doc/00000/1247/ 
+
 [2] M. Harmelin-Vivien et al., « Differential biomagnification of PCB, PBDE, Hg and radiocesium in the food web of the European hake from the NW Mediterranean », Mar. Pollut. Bull., vol. 64, no 5, p. 974‑983, mai 2012. https://doi.org/10.1016/j.marpolbul.2012.02.014
+
 [3] G. Harding, J. Dalziel et P. Vass, « Bioaccumulation of methylmercury within the marine food web of the outer Bay of Fundy, Gulf of Maine », PLoS ONE, vol. 13, no 7, juil. 2018.  https://doi.org/10.1371/journal.pone.0197220 
+
 [4] M. Jairus, T. Nhiwatiwa et J. A. Iitembu, « Heavy metal trophic transfer and human health risks in the northern Benguela Current ecosystem: a review with a focus on Cape hake species (Merluccius capensis and M. paradoxus) », Front. Fish Sci., vol. 4, Art. no 1734136, août 2026 https://doi.org/10.3389/frish.2026.1734136 
+
 [5] V. S. Somerset, « Mercury in fish: information for South Africa – a summary », ResearchGate https://www.researchgate.net/publication/343022004_Mercury_in_Fish_Information_for_South_Africa_-A_Summary
+
 [6] E. Muto, L. Soares, J. Sarkis, M. Hortellani, M. Petti et T. Corbisier, « Biomagnification of mercury through the food web of the Santos continental shelf, subtropical Brazil », Mar. Ecol. Prog. Ser., vol. 512, p. 55‑69, oct. 2014. https://doi.org/10.3354/meps10892
 
 ### Code
