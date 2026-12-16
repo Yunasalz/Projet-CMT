@@ -11,7 +11,7 @@
 #define f (0.786)
 #define GSI_adulte  (0.0663)
 #define GSI_juv (0.0028)
-#define mature_age (5) 
+#define mature_age (1) 
 #define teen_age (1)
 #define adult_age (3)
 #define dt (1.0/365.0) //years

@@ -1,5 +1,5 @@
 Average C (ug Hg / g) per region:
-Region North Atlantic (North Atlantic (13 °C)) : 0.1240 ug Hg / g
-Region West Atlantic (West Atlantic (10 °C)) : 0.0963 ug Hg / g
-Region Southwest Atlantic (Southwest Atlantic (8 °C)) : 0.1384 ug Hg / g
-Region Southeast Atlantic (Southeast Atlantic (18 °C)) : 0.1401 ug Hg / g
+Region North Atlantic (North Atlantic (13 °C)) : 0.1236 ug Hg / g
+Region West Atlantic (West Atlantic (10 °C)) : 0.0960 ug Hg / g
+Region Southwest Atlantic (Southwest Atlantic (8 °C)) : 0.1379 ug Hg / g
+Region Southeast Atlantic (Southeast Atlantic (18 °C)) : 0.1398 ug Hg / g
