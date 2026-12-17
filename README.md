@@ -12,13 +12,13 @@ For the weight/age's data of the hake, we took them from a science paper (page 7
 
 For the concentration of mercury in the different prey of the hake, we had to select them from studies analyzing the concentration of mercury in various aquatic species.  
  
-North Atlantic : As a juvenile, the hake eats mostly zooplankton. Then, as a teen, it eats S. pilchardus-L. Finally as an adult, its food regime is mainly composed of M. poutassou-L (table 4).[2] 
+North Atlantic : As a juvenile, the hake eats mostly zooplankton. Then, as a teen, it eats mainly S. pilchardus-L. Finally as an adult, its food regime is mainly composed of M. poutassou-L (table 4) [2].
   
-West Atlantic : As a juvenile, the hake eats mostly Nekton (8mm). Then, as a teen, it eats Atlantic Mackerel. Finally as an adult, its food regime is mainly composed of Atlantic Herring. (table 3)[3]   
+West Atlantic : As a juvenile, the hake eats mostly Nekton (8mm). Then, as a teen, it eats mainly Atlantic Mackerel. Finally as an adult, its food regime is mainly composed of Atlantic Herring (table 3) [3].   
  
-Southeast Atlantic : As a juvenile, the hake eats mostly crustaceans (figure 5)[4]. Then, as a teen, it eats Sardine. Finally as an adult, its food regime is mainly composed of Mackerel. (table 4 on page 7) [5] 
+Southeast Atlantic : As a juvenile, the hake eats mostly crustaceans (figure 5) [4]. Then, as a teen, it eats mainly Sardine. Finally as an adult, its food regime is mainly composed of Mackerel (table 4 on page 7) [5].
   
-Southwest Atlantic: As a juvenile, the hake eats mostly zooplankton. Then, as a teen, it eats São Paulo Squid. Finally as an adult, its food regime is mainly composed of Rough Squad.  (page 60) [6] 
+Southwest Atlantic: As a juvenile, the hake eats mostly zooplankton. Then, as a teen, it eats for the most part São Paulo Squid. Finally as an adult, its food regime is mainly composed of Rough Scad (page 60) [6].
   
 We placed all these data in the folder "data", respectively in the files "North_Atlantic_cd.csv", "West_Atlantic_cd.csv", "Southeast_Atlantic_cd.csv" and "Southwest_Atlantic_cd.csv". 
 
