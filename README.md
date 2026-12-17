@@ -54,6 +54,10 @@ cd bin
 
 ./run_prog.sh
 
+or directly:
+
+./bin/run_prog.sh
+
 The results will appear in the folder "results".
 
 This allows the program to be compiled and run at the same time.  
