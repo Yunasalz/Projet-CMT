@@ -8,7 +8,7 @@ Major pollutants such as mercury (Hg) are becoming increasingly common in the na
 
 For our program to function, we need the hake's weight according to its age and the concentration of mercury in hake's prey from different regions around the world.  
 
-For the weight/age's data of the hake, we took them from a science paper (page 78)[1]. However, the data were only available on the form of screenshot so we reported them in a file called "merlu_age_poids(Feuil1).csv" placed in the folder "data". 
+For the weight/age's data of the hake, we took them from a science paper (page 78)[1]. However, the data were not available in the form of a file so we reported them by hand in a file called "merlu_age_poids(Feuil1).csv" placed in the folder "data". 
 
 For the concentration of mercury in the different preys of the hake, we didn't find files with the data specifically for hake's preys. Instead, we select from studies analyzing the concentration of mercury in various aquatic species the ones relative to hake's preys.  
  
