@@ -10,7 +10,7 @@ For our program to function, we need the hake's weight according to its age and 
 
 For the weight/age's data of the hake, we took them from a science paper (page 78)[1]. However, the data were not available in the form of a file so we reported them by hand in a file called "merlu_age_poids(Feuil1).csv" placed in the folder "data". 
 
-For the concentration of mercury in the different preys of the hake, we didn't find files with the data specifically for hake's preys. Instead, we select from studies analyzing the concentration of mercury in various aquatic species the ones relative to hake's preys.  
+For the concentration of mercury in the different prey of the hake, we had to select them from studies analyzing the concentration of mercury in various aquatic species.  
  
 North Atlantic : As a juvenile, the hake eats mostly zooplankton. Then, as a teen, it eats S. pilchardus-L. Finally as an adult, its food regime is mainly composed of M. poutassou-L (table 4).[2] 
   
