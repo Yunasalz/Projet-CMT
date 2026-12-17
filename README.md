@@ -27,7 +27,9 @@ We placed all these data in the folder "data", respectively in the files "North_
 
 
 We have two different types of results. First, from our code on C, we obtain the results of our differential equation, the concentration of mercury in hake per region according to its age. It also includes the different parameters calculated by equations.c. They are the growth rates (G), the concentration of mercury in food (Cd), the ingestion rate (I), the elimination rate of Hg from fish (E) and the daily loss of Hg to the gonads per day (K). These results are stored in the text file "results.csv" with the name of the region and the average temperature of the water where the hake lives. 
+
 The second part of our outputs is the different graphs obtained through MATLAB with the file "hake_graphs.m". The main graphs show the mercury concentration in hake as a function of age and length. Each of these two graphs contains four curves, corresponding to mercury levels in relation to the hake's habitat zones. We also compare them to mercury risk categories to show the real extent of bioaccumulation. For each regions a part of our code in MATLAB determines the highest threshold that the concentration of mercury in the hake reaches. It is stocked on a TXT file called "risk_summary.txt". We also calculated the average concentration of mercury in the hake body during his whole life in the TXT file "average_Hg.txt" to compare more easily the regions.
+
 Another graph is for the biomagnification factor (BMF), it is plotted against time to see when the concentration of mercury in the fish exceeds that of their prey. The last three graphs show the percentage of the weekly tolerable mercury intake represented by a single 120g portion of hake as a function of the hake age. The first one is for a child, the second a woman and the last for a man. The toxicological reference value for mercury intake is 1.3 µg Hg /g and we used it as a threshold in the graphs. 
 
 ### Report
