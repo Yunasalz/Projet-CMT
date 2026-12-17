@@ -2,13 +2,13 @@
 
 ## Project Description
 
-Major pollutants such as mercury (Hg) are becoming increasingly common in the natural environment. They can therefore enter the food chain and start to accumulate gradually at different links. This means that these pollutants can have a very important impact on the different organisms living in each environment. The hake is one of the many fish that is affected by water contamination. The goal of our program is to determine the extent of the bioaccumulation of Hg in different habitats of the hake and show how it depends on its length and diet. For that, we use a differential equation that we resolved to plot the relation between the mercury concentration in the hake and its age and length. The measurments that we found for the hake weight and its corresponding age are extracted with a function and then also used for the different functions resolving the multiple variables of our main differential equation. Now that we have obtain the results for the equations, we stocked them in a CSV file (results.csv). With the numerical values we can now resolve the differential equation thanks to the function of equ_diff.c. These results are also stocked in results.csv and the file is then used in MATLAB to plot the graphs for the concentration of mercury according to the hake age and length, the biomagnification factor according to the hake age and three graphs representing the human health risk based on a weekly intake of hake for an average child, woman, and man. The whole code can be run thanks to the shell file.
+Major pollutants such as mercury (Hg) are becoming increasingly common in the natural environment. They can therefore enter the food chain and start to accumulate gradually at different links. This means that these pollutants can have a very important impact on the different organisms living in each environment. The hake is one of the many fish that is affected by water contamination. The goal of our program is to determine the extent of the bioaccumulation of Hg in different habitats of the hake and show how it depends on its length and diet. For that, we use a differential equation that we resolved to plot the relation between the mercury concentration in the hake and its age and length. The measurements that we found for the hake weight and its corresponding age are extracted with a function and then also used for the different functions resolving the multiple variables of our main differential equation. Now that we have obtain the results for the equations, we stocked them in a CSV file "results.csv". With the numerical values we can now resolve the differential equation thanks to the function of "equ_diff.c". These results are also stocked in "results.csv" and the file is then used in MATLAB to plot the graphs for the concentration of mercury according to the hake age and length, the biomagnification factor according to the hake age and three graphs representing the human health risk based on a weekly intake of hake for an average child, woman, and man. The whole code can be run thanks to the shell file.
 
 ### Input files
 
 For our program to function, we need the hake's weight according to its age and the concentration of mercury in hake's prey from different regions around the world.  
 
-For the weight/age's data of the hake, we took them from a science paper (page 78) [1]. However, the data were not available in the form of a file so we reported them by hand in a file called "merlu_age_poids(Feuil1).csv" placed in the folder "data". 
+For the weight/age's data of the hake, we took them from a scientific paper (page 78) [1]. However, the data were not available in the form of a file so we reported them by hand in a file called "merlu_age_poids(Feuil1).csv" placed in the folder "data". 
 
 For the concentration of mercury in the different prey of the hake, we had to select them from studies analyzing the concentration of mercury in various aquatic species.  
  
@@ -84,12 +84,10 @@ Salzmann Yuna & Thiervoz Marika
 
 ### Code
 
-(aide des assistants à mentionner pour le shell ??)
-
 Our code isn't based on external existing code.
 
-However, we used AI to enhance our code. On MATLAB, the functions "strrep" and "regexprep" were given by Claude AI in order to make our plots more readable. We also used it to create the files TXT and CSV to export our results from MATLAB to the folder "results". On C, to extract the data from the csv files, the command "sscanf" was given by AI.  AI also helped us resolve some errors while running our program and enhance the structure of our code (avoid repetitions and in the structure of the .h file). 
+However, we used AI to enhance our code. On MATLAB, the functions "strrep" and "regexprep" were given by Claude AI in order to make our plots more readable. We also used it to help us create the files TXT and CSV to export our results from MATLAB to the folder "results". On C, to extract the data from the CSV files, the command "sscanf" was also given by Claude AI.  Claude AI and Gemini AI also helped us resolve multiple errors while running our program and enhance the structure of our code (avoid repetitions and in the structure of the .h file). 
 
-For the shell structure, the extraction of the data from CSV files and the resolution of the differential equation with Euler's method, we referred to examples and exercise from the course.   
+For the shell structure, the extraction of the data from CSV files and the resolution of the differential equation with Euler's method, we referred to examples and exercise from the course. However, to adapt the shell for our code to function correctly, we used Gemini AI to mainly correct the definition of the MATLAB path.
 
 
