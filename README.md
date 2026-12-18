@@ -26,15 +26,20 @@ We placed all these data in the folder "data", respectively in the files "North_
 ### Output files
 
 
-We have two different types of results. First, from our code on C, we obtain the results of our differential equation, the concentration of mercury in hake per region according to its age. It also includes the different parameters calculated by equations.c. They are the growth rates (G), the concentration of mercury in food (Cd), the ingestion rate (I), the elimination rate of Hg from fish (E) and the daily loss of Hg to the gonads per day (K). These results are stored in the text file "results.csv" with the name of the region and the average temperature of the water where the hake lives. 
+We have two different types of results.
 
-The second part of our outputs is the different graphs obtained through MATLAB with the file "hake_graphs.m". The main graphs show the mercury concentration in hake as a function of age and length. Each of these two graphs contains four curves, corresponding to mercury levels in relation to the hake's habitat zones. We also compare them to mercury risk categories to show the real extent of bioaccumulation. For each regions a part of our code in MATLAB determines the highest threshold that the concentration of mercury in the hake reaches. It is stocked on a TXT file called "risk_summary.txt". We also calculated the average concentration of mercury in the hake body during his whole life in the TXT file "average_Hg.txt" to compare more easily the regions.
+The results of hake_main.c are stored in the text file "results.csv". The file size is 11,1 Ko.
 
-Another graph is for the biomagnification factor (BMF), it is plotted against time to see when the concentration of mercury in the fish exceeds that of their prey. The last three graphs show the percentage of the weekly tolerable mercury intake represented by a single 120g portion of hake as a function of the hake age. The first one is for a child, the second a woman and the last for a man. The toxicological reference value for mercury intake is 1.3 µg Hg /g and we used it as a threshold in the graphs. 
+The second part of our outputs is the different graphs and files obtained through MATLAB with the file "hake_graphs.m". 
 
-### Report
+The graphs hake_simulation_results.png size is 130 Ko.
 
-Templates for .tex and .odt formats are provided in "docs/". The formatting can be changed, but the sections should remain the same. The final report should be placed in "docs/" as "report.pdf".
+The bmf_vs_age.png graph size is 84.8 Ko.
+
+The human_risk.png graphs size is 114 Ko.
+
+The highest risk threshold that the concentration of mercury in the hake reaches is stocked on a TXT file called "risk_summary.txt". This file size is 183 bytes. The average concentration of mercury in the hake body during his whole life is in the TXT file "average_Hg.txt" whose size is 320 bytes.
+
 
 ## Running the program
 
