@@ -26,7 +26,7 @@ We placed all these data in the folder "data", respectively in the files "North_
 ### Output files
 
 
-We have two different types of results.
+We have two different types of results stored in the folder "results".
 
 The results of hake_main.c are stored in the text file "results.csv". The file size is 11.1 KB.
 
