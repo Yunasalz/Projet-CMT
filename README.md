@@ -8,7 +8,7 @@ Major pollutants such as mercury (Hg) are becoming increasingly common in the na
 
 For our program to function, we need the hake's weight according to its age and the concentration of mercury in hake's prey from different regions around the world.  
 
-For the weight/age's data of the hake, we took them from a scientific paper (page 78) [1]. However, the data were not available in the form of a file so we reported them by hand in a file called "merlu_age_poids(Feuil1).csv" placed in the folder "data". 
+For the weight/age's data of the hake, we took them from a scientific paper (page 78) [1]. However, the data were not available in the form of a file so we reported them by hand in a file called "merlu_age_poids(Feuil1).csv" placed in the folder "data". The file size is 255 bytes. 
 
 For the concentration of mercury in the different prey of the hake, we had to select them from studies analyzing the concentration of mercury in various aquatic species.  
  
@@ -20,7 +20,7 @@ Southeast Atlantic : As a juvenile, the hake eats mostly crustaceans (figure 5) 
   
 Southwest Atlantic: As a juvenile, the hake eats mostly zooplankton. Then, as a teen, it eats for the most part São Paulo Squid. Finally as an adult, its food regime is mainly composed of Rough Scad (page 60) [6].
   
-We placed all these data in the folder "data", respectively in the files "North_Atlantic_cd.csv", "West_Atlantic_cd.csv", "Southeast_Atlantic_cd.csv" and "Southwest_Atlantic_cd.csv". 
+We placed all these data in the folder "data", respectively in the files "North_Atlantic_cd.csv", "West_Atlantic_cd.csv", "Southeast_Atlantic_cd.csv" and "Southwest_Atlantic_cd.csv".The file size are respectively 17 bytes, 21 bytes, 15 bytes and 18 bytes. 
 
 
 ### Output files
