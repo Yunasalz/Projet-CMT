@@ -30,7 +30,7 @@ We have two different types of results.
 
 The results of hake_main.c are stored in the text file "results.csv". The file size is 11.1 KB.
 
-The second part of our outputs is the different graphs and files obtained through MATLAB with the file "hake_graphs.m". 
+The second part of our outputs is the different graphs and files obtained through MATLAB with the file "hake_graphs.m". These graphs are stored in the subfolder "figures".
 
 The graphs hake_simulation_results.png size is 130 KB.
 
